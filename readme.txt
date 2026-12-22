@@ -106,7 +106,7 @@ Release Date: Unreleased
 
 * Added: A redesigned settings screen that matches WordPress, with the tabs **Content**, **Label**, **Style**, **Motion**, **Advanced**, **Shortcode** and **Tools**.
 * Added: A live **Preview** that shows the ticker with your changes before you save them.
-* Added: **Order by** title and number of comments; the shortcode also accepts `menu_order`, `author`, `name`, `ID` and `none`.
+* Added: **Order by** title and number of comments; the shortcode also accepts `menu_order`, `author`, `name`, `ID`, `none` and `post__in`.
 * Added: Visitors who turned off animations on their device get a strip they can scroll by hand.
 * Added: The ticker stops while someone moves through the titles with the keyboard, and brings the chosen title into view.
 * Added: Filter `spt_allowed_post_types`, and the post as second parameter of `spt_post_custom_redir_link`.

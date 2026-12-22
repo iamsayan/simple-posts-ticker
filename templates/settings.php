@@ -54,7 +54,7 @@ $spt_action   = admin_url( 'admin-post.php' );
 
 		<div class="spt-layout">
 			<div class="spt-main">
-				<form id="spt-form" method="post" action="options.php">
+				<form id="spt-form" method="post" action="options.php" novalidate>
 					<?php settings_fields( $group ); ?>
 
 					<section class="spt-preview" aria-labelledby="spt-preview-title">

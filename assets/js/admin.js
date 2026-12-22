@@ -73,7 +73,13 @@
 			}
 		} );
 	} );
-	window.addEventListener( 'hashchange', () => openTab( window.location.hash.slice( 1 ) ) );
+	window.addEventListener( 'hashchange', () => {
+		const name = window.location.hash.slice( 1 );
+		// Other addresses are not tabs, such as WordPress's "Skip to main content".
+		if ( oldTabs[ name ] || tabs.some( ( tab ) => tab.dataset.tab === name ) ) {
+			openTab( name );
+		}
+	} );
 
 	/* Fields that depend on another field. */
 
@@ -154,6 +160,34 @@
 		schedulePreview();
 	}
 
+	/**
+	 * Show what was really saved: the server replaces values that are not valid.
+	 *
+	 * @param {string}   html Settings screen after saving.
+	 * @param {FormData} sent Submitted values; a field changed since then is left alone.
+	 * @return {boolean} Whether a value was replaced.
+	 */
+	function showSaved( html, sent ) {
+		const page = new DOMParser().parseFromString( html, 'text/html' );
+		let replaced = false;
+
+		form.querySelectorAll( '.spt-field input:not([type="hidden"]):not([type="checkbox"]):not([type="button"])' ).forEach( ( field ) => {
+			const fresh = field.id && page.getElementById( field.id );
+			if ( ! fresh || field.value !== sent.get( field.name ) || field.value === fresh.value ) {
+				return;
+			}
+			// Cleared fields get their default and lose outer spaces; no need to report that.
+			replaced = replaced || ( field.value.trim() !== '' && field.value.trim() !== fresh.value );
+			field.value = fresh.value;
+			if ( field.classList.contains( 'spt-color' ) ) {
+				field.classList.remove( 'iris-error' );
+				field.closest( '.wp-picker-container' ).querySelector( '.wp-color-result' ).style.backgroundColor = fresh.value;
+			}
+		} );
+
+		return replaced;
+	}
+
 	async function save() {
 		if ( saving ) {
 			return;
@@ -165,12 +199,18 @@
 
 		try {
 			// Not form.action: the form has a field with that name.
-			const response = await fetch( form.getAttribute( 'action' ), { method: 'POST', body: new FormData( form ), credentials: 'same-origin' } );
+			const sent = new FormData( form );
+			const response = await fetch( form.getAttribute( 'action' ), { method: 'POST', body: sent, credentials: 'same-origin' } );
 			// options.php redirects back with this argument only after it saved.
 			if ( ! response.ok || ! new URL( response.url ).searchParams.has( 'settings-updated' ) ) {
 				throw new Error( 'Not saved' );
 			}
-			setStatus( dirty ? text.unsaved : text.saved, dirty ? 'unsaved' : 'saved' );
+			const replaced = showSaved( await response.text(), sent );
+			if ( dirty ) {
+				setStatus( text.unsaved, 'unsaved' );
+			} else {
+				setStatus( replaced ? text.fixed : text.saved, 'saved' );
+			}
 		} catch ( error ) {
 			dirty = true;
 			setStatus( text.failed, 'error' );
@@ -187,6 +227,7 @@
 	window.addEventListener( 'beforeunload', ( event ) => {
 		if ( dirty ) {
 			event.preventDefault();
+			event.returnValue = ''; // Older browsers.
 		}
 	} );
 

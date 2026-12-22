@@ -10,6 +10,8 @@
   starts it again.
 - **Save Changes**, Ctrl+S or ⌘S saves all tabs at once. The bar at the bottom
   says when there are unsaved changes.
+- A value that is not valid, such as the size `abc`, is replaced when you save.
+  The bar at the bottom tells you.
 - Some settings appear only when another setting needs them.
 - Each tab has its own address, for example `#motion`.
 

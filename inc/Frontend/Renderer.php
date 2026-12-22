@@ -66,7 +66,7 @@ final class Renderer {
 		}
 
 		$classes = [ 'spt-container', 'spt-border', 'spt-label-' . $this->options['label_position'] ];
-		$label   = $this->options['label_text'] ? $this->options['label_text'] : __( 'Latest Posts', 'simple-posts-ticker' );
+		$label   = '' !== $this->options['label_text'] ? $this->options['label_text'] : __( 'Latest Posts', 'simple-posts-ticker' );
 
 		if ( is_rtl() ) {
 			$classes[] = 'spt-rtl';
@@ -145,7 +145,7 @@ final class Renderer {
 	 * The message shown when no posts match.
 	 */
 	private function empty_item(): string {
-		$text = $this->options['no_content_text'] ? $this->options['no_content_text'] : __( 'There are no matching posts to show', 'simple-posts-ticker' );
+		$text = '' !== $this->options['no_content_text'] ? $this->options['no_content_text'] : __( 'There are no matching posts to show', 'simple-posts-ticker' );
 
 		return '<span class="spt-item">' . esc_html( $text ) . '</span>';
 	}

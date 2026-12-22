@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-22T16:31:18+00:00\n"
+"POT-Creation-Date: 2026-12-22T16:44:18+00:00\n"
 "Project-Id-Version: Simple Posts Ticker 2.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simple-posts-ticker\n"
 "X-Domain: simple-posts-ticker\n"
@@ -55,7 +55,7 @@ msgid "Post type, or several separated by commas. \"spt_ticker\" shows your own 
 msgstr ""
 
 #: inc/Admin/AttributeReference.php:29
-msgid "date, modified, title, comment_count, menu_order or random."
+msgid "date, modified, title, comment_count, menu_order, random or post__in (the order of include)."
 msgstr ""
 
 #: inc/Admin/AttributeReference.php:30
@@ -192,7 +192,7 @@ msgid "Space around each title."
 msgstr ""
 
 #: inc/Admin/AttributeReference.php:67
-msgid "none, solid, dotted, dashed or double."
+msgid "none, solid, dotted, dashed, double, groove, ridge, inset or outset."
 msgstr ""
 
 #: inc/Admin/AttributeReference.php:68
@@ -751,14 +751,18 @@ msgid "Settings saved"
 msgstr ""
 
 #: inc/Admin/SettingsPage.php:99
-msgid "Not saved. Reload the page and try again."
+msgid "Settings saved. Values that are not valid were replaced."
 msgstr ""
 
 #: inc/Admin/SettingsPage.php:100
-msgid "The preview could not be loaded."
+msgid "Not saved. Reload the page and try again."
 msgstr ""
 
 #: inc/Admin/SettingsPage.php:101
+msgid "The preview could not be loaded."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:102
 msgid "Copied"
 msgstr ""
 

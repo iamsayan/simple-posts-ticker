@@ -28,7 +28,7 @@ final class Css {
 	public static function size( string $value ): ?string {
 		$value = trim( $value );
 
-		if ( ! preg_match( '/^[a-z0-9\s.%+\-*\/(),]+$/i', $value ) || substr_count( $value, '(' ) !== substr_count( $value, ')' ) ) {
+		if ( ! preg_match( '/^[a-z0-9\s.%+\-*\/(),]+$/i', $value ) || substr_count( $value, '(' ) !== substr_count( $value, ')' ) || false !== strpos( $value, '/*' ) ) {
 			return null;
 		}
 
@@ -37,6 +37,13 @@ final class Css {
 			$allowed = [ '', 'calc', 'min', 'max', 'clamp', 'var' ];
 
 			return array_diff( array_map( 'strtolower', $functions[1] ), $allowed ) ? null : $value;
+		}
+
+		$number  = '[+-]?(?:\d+\.?\d*|\.\d+)(?:%|[a-z]{1,5})?';
+		$keyword = 'auto|thin|medium|thick|smaller|larger|(?:xx?-)?small|(?:xx?x?-)?large|inherit|initial|unset|revert';
+
+		if ( ! preg_match( "#^(?:{$number}|{$keyword})(?:(?:\s+|\s*/\s*)(?:{$number}|{$keyword}))*$#i", $value ) ) {
+			return null;
 		}
 
 		// "10" is not valid CSS; read it as pixels.

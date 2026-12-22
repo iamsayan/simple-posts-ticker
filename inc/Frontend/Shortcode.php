@@ -38,6 +38,13 @@ final class Shortcode implements Service {
 	];
 
 	/**
+	 * Whether a ticker is being built now.
+	 *
+	 * @var bool
+	 */
+	private static bool $building = false;
+
+	/**
 	 * Add the hooks.
 	 */
 	public function register(): void {
@@ -62,13 +69,26 @@ final class Shortcode implements Service {
 	/**
 	 * Build the ticker from settings and attributes, without loading its files.
 	 *
+	 * An automatic excerpt runs the content filters. If one of those adds a
+	 * ticker, that inner ticker stays empty; it would never end otherwise.
+	 *
 	 * @param array<string, mixed> $atts     Attributes as typed.
 	 * @param array<string, mixed> $settings Clean settings by option key.
 	 */
 	public function build( array $atts, array $settings ): string {
-		$options = $this->options( $atts, $settings );
+		if ( self::$building ) {
+			return '';
+		}
 
-		return ( new Renderer( $options ) )->render( ( new PostQuery() )->get( $options ) );
+		self::$building = true;
+
+		try {
+			$options = $this->options( $atts, $settings );
+
+			return ( new Renderer( $options ) )->render( ( new PostQuery() )->get( $options ) );
+		} finally {
+			self::$building = false;
+		}
 	}
 
 	/**
@@ -91,7 +111,12 @@ final class Shortcode implements Service {
 		}
 
 		foreach ( [ 'include', 'exclude' ] as $name ) {
-			$options[ $name ] = wp_parse_id_list( $atts[ $name ] );
+			$options[ $name ] = array_values( array_filter( wp_parse_id_list( $atts[ $name ] ) ) );
+		}
+
+		// The saved categories are for posts only; an attribute always counts.
+		if ( $atts['category'] === $defaults['category'] && 'post' !== ( $options['post_type'] ?? '' ) ) {
+			$options['category'] = [];
 		}
 
 		foreach ( [ 'link_class', 'css_class' ] as $name ) {

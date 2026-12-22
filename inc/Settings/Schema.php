@@ -42,8 +42,15 @@ final class Schema {
 			'attribute' => 'order_by',
 			'type'      => 'choice',
 			'default'   => 'date',
-			'choices'   => [ 'date', 'modified', 'rand', 'title', 'menu_order', 'comment_count', 'author', 'name', 'ID', 'none' ],
-			'aliases'   => [ 'random' => 'rand' ],
+			'choices'   => [ 'date', 'modified', 'rand', 'title', 'menu_order', 'comment_count', 'author', 'name', 'ID', 'post__in', 'none' ],
+			'aliases'   => [
+				'random'        => 'rand',
+				'post_date'     => 'date',
+				'post_modified' => 'modified',
+				'post_title'    => 'title',
+				'post_author'   => 'author',
+				'post_name'     => 'name',
+			],
 		],
 		'spt_show_order'             => [
 			'attribute' => 'order',
@@ -106,7 +113,7 @@ final class Schema {
 			'attribute' => 'ticker_border',
 			'type'      => 'choice',
 			'default'   => 'solid',
-			'choices'   => [ 'none', 'solid', 'dotted', 'dashed', 'double' ],
+			'choices'   => [ 'none', 'solid', 'dotted', 'dashed', 'double', 'groove', 'ridge', 'inset', 'outset' ],
 		],
 		'spt_border_width'           => [
 			'attribute' => 'ticker_border_width',

@@ -34,7 +34,9 @@ final class PostQuery {
 
 		$args = [
 			'numberposts' => $options['num_posts'],
-			'post_type'   => $types,
+			'category'    => '0',
+			// One type is a string, as in 1.x: query filters may compare it.
+			'post_type'   => 1 === count( $types ) ? $types[0] : $types,
 			'post_status' => 'publish',
 			'orderby'     => $options['order_by'],
 			'order'       => $options['order'],
@@ -44,7 +46,7 @@ final class PostQuery {
 
 		if ( '' !== $options['category_name'] ) {
 			$args['category_name'] = $options['category_name'];
-		} elseif ( $options['category'] && in_array( 'post', $types, true ) ) {
+		} elseif ( $options['category'] ) {
 			$args['category'] = implode( ',', $options['category'] );
 		}
 

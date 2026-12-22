@@ -26,7 +26,7 @@ final class AttributeReference {
 			__( 'Posts', 'simple-posts-ticker' )        => [
 				'num_posts'     => __( 'Number of posts; -1 shows all.', 'simple-posts-ticker' ),
 				'post_type'     => __( 'Post type, or several separated by commas. "spt_ticker" shows your own messages.', 'simple-posts-ticker' ),
-				'order_by'      => __( 'date, modified, title, comment_count, menu_order or random.', 'simple-posts-ticker' ),
+				'order_by'      => __( 'date, modified, title, comment_count, menu_order, random or post__in (the order of include).', 'simple-posts-ticker' ),
 				'order'         => __( 'DESC or ASC.', 'simple-posts-ticker' ),
 				'category'      => __( 'Category IDs separated by commas; 0 means all.', 'simple-posts-ticker' ),
 				'category_name' => __( 'Category slugs separated by commas. Replaces category.', 'simple-posts-ticker' ),
@@ -64,7 +64,7 @@ final class AttributeReference {
 				'content_link_padding' => __( 'Space around each title.', 'simple-posts-ticker' ),
 				'content_colour'       => __( 'Text color.', 'simple-posts-ticker' ),
 				'content_bg_colour'    => __( 'Background color.', 'simple-posts-ticker' ),
-				'ticker_border'        => __( 'none, solid, dotted, dashed or double.', 'simple-posts-ticker' ),
+				'ticker_border'        => __( 'none, solid, dotted, dashed, double, groove, ridge, inset or outset.', 'simple-posts-ticker' ),
 				'ticker_border_width'  => __( 'Border width.', 'simple-posts-ticker' ),
 				'ticker_border_radius' => __( 'Rounded corners.', 'simple-posts-ticker' ),
 				'ticker_border_colour' => __( 'Border color.', 'simple-posts-ticker' ),

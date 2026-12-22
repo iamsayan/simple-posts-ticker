@@ -96,6 +96,7 @@ final class SettingsPage implements Service {
 						'unsaved' => __( 'Unsaved changes', 'simple-posts-ticker' ),
 						'saving'  => __( 'Saving…', 'simple-posts-ticker' ),
 						'saved'   => __( 'Settings saved', 'simple-posts-ticker' ),
+						'fixed'   => __( 'Settings saved. Values that are not valid were replaced.', 'simple-posts-ticker' ),
 						'failed'  => __( 'Not saved. Reload the page and try again.', 'simple-posts-ticker' ),
 						'preview' => __( 'The preview could not be loaded.', 'simple-posts-ticker' ),
 						'copied'  => __( 'Copied', 'simple-posts-ticker' ),

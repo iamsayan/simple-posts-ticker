@@ -251,7 +251,7 @@ final class Layout {
 	 * @return array<int, array<string, mixed>>
 	 */
 	private static function style(): array {
-		$has_border = [ 'spt_border', [ 'solid', 'dotted', 'dashed', 'double' ] ];
+		$has_border = [ 'spt_border', [ 'solid', 'dotted', 'dashed', 'double', 'groove', 'ridge', 'inset', 'outset' ] ];
 
 		return [
 			[

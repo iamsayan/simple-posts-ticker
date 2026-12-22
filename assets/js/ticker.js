@@ -30,6 +30,8 @@
 			this.animation = null;
 			this.width = 0;
 			this.box = 0;
+			this.start = 0;
+			this.end = 0;
 
 			if ( data.pauseonhover === 'true' ) {
 				root.addEventListener( 'mouseenter', () => this.pause( 'hover' ) );
@@ -43,7 +45,6 @@
 					root.scrollLeft = 0;
 				}
 			} );
-			reducedMotion.addEventListener( 'change', () => this.layout( true ) );
 
 			// Also runs once at the start, and when a hidden ticker is shown.
 			this.observer = new ResizeObserver( () => this.layout() );
@@ -54,7 +55,9 @@
 		/** Measure and (re)start, unless nothing changed. */
 		layout( force = false ) {
 			const style = getComputedStyle( this.root );
-			const box = this.root.clientWidth - parseFloat( style.paddingLeft ) - parseFloat( style.paddingRight );
+			const before = parseFloat( style.paddingLeft );
+			const after = parseFloat( style.paddingRight );
+			const box = this.root.clientWidth - before - after;
 			const width = this.group.getBoundingClientRect().width;
 
 			if ( ! force && Math.abs( box - this.box ) < 1 && Math.abs( width - this.width ) < 1 ) {
@@ -62,10 +65,17 @@
 			}
 
 			const first = ! this.width;
+			const time = this.animation ? this.animation.currentTime : 0;
+			// A web font often changes the width right after the start: go on with
+			// the delay or first pass then, instead of jumping into the loop.
+			const inIntro = this.animation && ( ! this.looping || time < this.animation.effect.getTiming().delay );
 			const progress = this.animation && this.looping ? this.animation.effect.getComputedTiming().progress : 0;
 
 			this.box = box;
 			this.width = width;
+			// The padding is visible too, so titles enter and leave at its outer edge.
+			this.start = -before;
+			this.end = box + after;
 			this.stop();
 
 			if ( box <= 0 || width <= 0 ) {
@@ -77,13 +87,16 @@
 			}
 
 			const copies = this.continuous
-				? Math.min( MAX_COPIES, Math.max( this.minCopies, Math.ceil( box / width ) ) + 1 )
+				? Math.min( MAX_COPIES, Math.max( this.minCopies, Math.ceil( this.root.clientWidth / width ) ) + 1 )
 				: 1;
 			this.addCopies( copies - 1 );
 			this.total = width * copies;
 
-			if ( first ) {
+			if ( first || inIntro ) {
 				this.playIntro();
+				if ( inIntro ) {
+					this.animation.currentTime = time;
+				}
 			} else {
 				this.playLoop();
 				this.animation.currentTime = ( progress || 0 ) * this.animation.effect.getTiming().duration;
@@ -105,23 +118,24 @@
 
 		/** The first pass can start in view, or from the edge into the loop. */
 		playIntro() {
-			const end = this.toLeft ? -this.width : this.box;
+			const exit = this.toLeft ? this.start - this.width : this.end;
 
 			if ( this.continuous && this.startVisible ) {
 				this.playLoop( this.delay );
 			} else if ( this.continuous ) {
-				this.play( this.toLeft ? this.box : -this.total, this.toLeft ? 0 : -this.width, 1, this.delay );
+				this.play( this.toLeft ? this.end : this.start - this.total, this.toLeft ? this.start : this.start - this.width, 1, this.delay );
 			} else if ( this.startVisible ) {
-				this.play( 0, end, 1, this.delay );
+				this.play( 0, exit, 1, this.delay );
 			} else {
 				this.playLoop( this.delay );
 			}
 		}
 
 		playLoop( delay = 0 ) {
-			const start = this.continuous ? 0 : this.box;
+			const right = this.continuous ? this.start : this.end;
+			const left = this.start - this.width;
 
-			this.play( this.toLeft ? start : -this.width, this.toLeft ? -this.width : start, Infinity, delay );
+			this.play( this.toLeft ? right : left, this.toLeft ? left : right, Infinity, delay );
 		}
 
 		play( from, to, iterations, delay ) {
@@ -211,6 +225,14 @@
 			}
 		} );
 	}
+
+	reducedMotion.addEventListener( 'change', () => {
+		document.querySelectorAll( '.spt-marquee' ).forEach( ( root ) => {
+			if ( tickers.has( root ) ) {
+				tickers.get( root ).layout( true );
+			}
+		} );
+	} );
 
 	window.simplePostsTicker = { init };
 

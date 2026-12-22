@@ -36,9 +36,9 @@ The setting with the same job is in the
 | --- | --- |
 | `num_posts` | A number; `-1` shows all. |
 | `post_type` | A post type, several separated by commas, or `any`. `spt_ticker` shows [your own messages](own-messages.md). |
-| `order_by` | `date`, `modified`, `title`, `name`, `author`, `comment_count`, `menu_order`, `ID`, `random` or `none`. |
+| `order_by` | `date`, `modified`, `title`, `name`, `author`, `comment_count`, `menu_order`, `ID`, `random`, `none` or `post__in` (the order of the IDs in `include`). |
 | `order` | `DESC` or `ASC`. |
-| `category` | Category IDs separated by commas. `0` means all. A minus leaves a category out: `-4`. |
+| `category` | Category IDs separated by commas. `0` means all. A minus leaves a category out: `-4`. The categories saved on the settings screen count only for a ticker with posts alone. |
 | `category_name` | Category slugs separated by commas. Used instead of `category`. |
 | `include` | Post IDs. Only these are shown. They must be of the chosen post type. |
 | `exclude` | Post IDs to leave out. |
@@ -86,7 +86,7 @@ The setting with the same job is in the
 | `content_link_padding` | A size, or up to four sizes. |
 | `content_colour` | A color. |
 | `content_bg_colour` | A color. |
-| `ticker_border` | `none`, `solid`, `dotted`, `dashed` or `double`. |
+| `ticker_border` | `none`, `solid`, `dotted`, `dashed`, `double`, `groove`, `ridge`, `inset` or `outset`. |
 | `ticker_border_width` | A size. |
 | `ticker_border_radius` | A size. |
 | `ticker_border_colour` | A color. |

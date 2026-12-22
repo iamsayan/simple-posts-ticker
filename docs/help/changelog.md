@@ -6,7 +6,7 @@
 
 ## 2.0.0
 
-Not released yet.
+December 22, 2026.
 
 ### New
 

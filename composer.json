@@ -16,10 +16,7 @@
     "autoload": {
         "psr-4": {
             "SimplePostsTicker\\": "inc/"
-        },
-        "files": [
-            "functions.php"
-        ]
+        }
     },
     "scripts": {
         "tools": "@composer install --working-dir=tools",

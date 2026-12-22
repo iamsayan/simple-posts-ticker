@@ -2,7 +2,7 @@
 All notable changes to this project will be documented in this file.
 
 ## 2.0.0
-Release Date: Unreleased
+Release Date: December 22, 2026
 
 **New**
 

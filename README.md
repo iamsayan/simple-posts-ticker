@@ -71,7 +71,7 @@ branch from `master` and follow [AGENTS.md](AGENTS.md).
 
 - [Support forum](https://wordpress.org/support/plugin/simple-posts-ticker) on
   wordpress.org
-- A [5-star review](https://wordpress.org/support/plugin/simple-posts-ticker/reviews/?rate=5#new-post)
+- A [review](https://wordpress.org/support/plugin/simple-posts-ticker/reviews/#new-post)
   helps a lot
 
 ## Changelog

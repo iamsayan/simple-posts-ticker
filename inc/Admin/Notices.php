@@ -100,9 +100,9 @@ final class Notices implements Service {
 		if ( $this->is_due( 'rating' ) ) {
 			$this->request(
 				'rating',
-				__( 'You have used Simple Posts Ticker for more than a week. Could you give it a 5-star rating on WordPress.org? It helps others find the plugin.', 'simple-posts-ticker' ),
-				'https://wordpress.org/support/plugin/simple-posts-ticker/reviews/?filter=5#new-post',
-				__( 'Rate the plugin', 'simple-posts-ticker' ),
+				__( 'You have used Simple Posts Ticker for more than a week. Could you review it on WordPress.org? It helps others find the plugin.', 'simple-posts-ticker' ),
+				'https://wordpress.org/support/plugin/simple-posts-ticker/reviews/#new-post',
+				__( 'Write a review', 'simple-posts-ticker' ),
 				__( 'I already did', 'simple-posts-ticker' )
 			);
 		} elseif ( $this->is_due( 'donate' ) ) {

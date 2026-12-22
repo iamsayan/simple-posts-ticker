@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-22T16:44:18+00:00\n"
+"POT-Creation-Date: 2026-12-22T16:47:37+00:00\n"
 "Project-Id-Version: Simple Posts Ticker 2.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simple-posts-ticker\n"
 "X-Domain: simple-posts-ticker\n"
@@ -687,11 +687,12 @@ msgid "Set up your ticker"
 msgstr ""
 
 #: inc/Admin/Notices.php:103
-msgid "You have used Simple Posts Ticker for more than a week. Could you give it a 5-star rating on WordPress.org? It helps others find the plugin."
+msgid "You have used Simple Posts Ticker for more than a week. Could you review it on WordPress.org? It helps others find the plugin."
 msgstr ""
 
 #: inc/Admin/Notices.php:105
-msgid "Rate the plugin"
+#: templates/settings.php:209
+msgid "Write a review"
 msgstr ""
 
 #: inc/Admin/Notices.php:106
@@ -994,10 +995,6 @@ msgstr ""
 
 #: templates/settings.php:207
 msgid "A review helps others find it. A coffee keeps it going."
-msgstr ""
-
-#: templates/settings.php:209
-msgid "Rate 5 stars"
 msgstr ""
 
 #: templates/settings.php:210

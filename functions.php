@@ -2,13 +2,12 @@
 /**
  * Public functions for themes and other plugins.
  *
- * No ABSPATH check here: Composer loads this file outside WordPress too, and
- * exiting would silently stop tools such as PHPStan.
- *
  * @package SimplePostsTicker
  */
 
 declare( strict_types=1 );
+
+defined( 'ABSPATH' ) || exit;
 
 if ( ! function_exists( 'spt_render_posts_ticker' ) ) {
 	/**

@@ -12,7 +12,8 @@ WordPress plugin that shows posts or messages in a scrolling ticker.
 
 ```
 simple-posts-ticker.php   Bootstrap: constants, PHP check, autoloader. Must parse on old PHP.
-functions.php             Public function spt_render_posts_ticker(). Loaded by Composer, so no ABSPATH exit.
+functions.php             Public function spt_render_posts_ticker(). Not in Composer's autoloader: its ABSPATH exit
+                          would silently stop tools such as PHPStan.
 uninstall.php             Calls Lifecycle::uninstall()
 inc/
   Plugin.php              List of services, URLs and paths

@@ -206,7 +206,7 @@ $spt_action   = admin_url( 'admin-post.php' );
 					<h2><?php esc_html_e( 'Support the plugin', 'simple-posts-ticker' ); ?></h2>
 					<p><?php esc_html_e( 'A review helps others find it. A coffee keeps it going.', 'simple-posts-ticker' ); ?></p>
 					<div class="spt-actions">
-						<a class="button" href="https://wordpress.org/support/plugin/simple-posts-ticker/reviews/?filter=5#new-post" target="_blank" rel="noopener"><?php esc_html_e( 'Rate 5 stars', 'simple-posts-ticker' ); ?></a>
+						<a class="button" href="https://wordpress.org/support/plugin/simple-posts-ticker/reviews/#new-post" target="_blank" rel="noopener"><?php esc_html_e( 'Write a review', 'simple-posts-ticker' ); ?></a>
 						<a class="button" href="https://www.paypal.me/iamsayan/" target="_blank" rel="noopener"><?php esc_html_e( 'Buy me a coffee', 'simple-posts-ticker' ); ?></a>
 					</div>
 				</div>

@@ -49,7 +49,7 @@ Show your latest posts, or your own messages, in a scrolling news ticker. Lightw
 
 * Questions and bug reports: the [support forum](https://wordpress.org/support/plugin/simple-posts-ticker).
 * Development happens [on GitHub](https://github.com/iamsayan/simple-posts-ticker). Pull requests are welcome.
-* Like the plugin? Please leave a [5-star review](https://wordpress.org/support/plugin/simple-posts-ticker/reviews/?rate=5#new-post).
+* Like the plugin? Please leave a [review](https://wordpress.org/support/plugin/simple-posts-ticker/reviews/#new-post).
 
 == Installation ==
 
@@ -97,10 +97,10 @@ Yes. Settings, shortcodes and Tickers are kept. If you use custom code, read [Up
 
 == Changelog ==
 
-If you like Simple Posts Ticker, please take a moment to [give a 5-star rating](https://wordpress.org/support/plugin/simple-posts-ticker/reviews/?rate=5#new-post). It helps to keep development and support going strong. Thank you!
+If you like Simple Posts Ticker, please take a moment to [write a review](https://wordpress.org/support/plugin/simple-posts-ticker/reviews/#new-post). It helps to keep development and support going strong. Thank you!
 
 = 2.0.0 =
-Release Date: Unreleased
+Release Date: December 22, 2026
 
 **New**
 

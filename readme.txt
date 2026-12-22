@@ -1,87 +1,148 @@
 === Simple Posts Ticker - Easy, Lightweight & Flexible ===
 Contributors: infosatech
-Tags: marquee, posts ticker, jQuery posts ticker, news headlines, news ticker, event ticker, posts scroll
-Requires at least: 4.6
-Tested up to: 6.3
-Stable tag: 1.1.6
-Requires PHP: 5.6
+Tags: news ticker, posts ticker, marquee, headlines, scrolling text
+Requires at least: 5.6
+Tested up to: 7.2
+Stable tag: 2.0.0
+Requires PHP: 7.4
 Donate link: https://www.paypal.me/iamsayan/
 License: GPLv3
-License URI: http://www.gnu.org/licenses/gpl.html
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-The Simple Posts Ticker plugin is a small tool that shows your most recent posts in a marquee style.
+Show your latest posts, or your own messages, in a scrolling news ticker. Lightweight, no jQuery, with a live preview.
 
 == Description ==
 
-The Simple Posts Ticker plugin brings a lightweight, flexible and easy way to configure news ticker plugin to WordPress website. This plugin adds scrolling horizontal posts tickers to your site. It can be use as shortcode or PHP codes. You can customize every setting of this plugin in the admin dashboard.
+**Simple Posts Ticker** adds a moving strip of post titles to your site, like the news line on television. Visitors click a title to read the post. Put it in a page, header, sidebar or footer with one shortcode: `[spt-posts-ticker]`.
 
-### Advantages of this plugin
+📖 **[Read the documentation](https://github.com/iamsayan/simple-posts-ticker/blob/master/docs/README.md)**: every setting and attribute, step by step.
 
-* Lightweight jQuery.
-* CSS Ticker Animation.
-* Easy to configuration.
-* Multi Post Support.
-* Full RTL Support.
-* Custom Post Types support.
-* Select post by date/modified date or randomly.
-* Select posts by their category.
-* Option to show a label before ticker.
-* Option to customize all and everything.
-* Supports localization.
+= Choose what it shows =
 
-Like Simple Posts Ticker plugin? Consider leaving a [5 star review](https://wordpress.org/support/plugin/simple-posts-ticker/reviews/?rate=5#new-post).
+* Your latest posts, pages or any public post type.
+* **Your own messages**, such as an announcement, with or without a link.
+* Posts from chosen categories, ordered by published date, modified date, title, number of comments or at random.
+* The date, author or excerpt next to each title.
 
-### Shortcode instructions
+= Make it yours =
 
-Using default settings: **[spt-posts-ticker]**
+* A **live preview** on the settings screen, so you see each change before you save it.
+* A label such as "Latest Posts", on the left or right.
+* Colors, font sizes, spacing, borders and rounded corners, plus custom CSS.
+* Direction, speed, continuous flow, delay and pause on hover.
+* Several tickers on one page, each with its own look, through shortcode attributes.
 
-You can use some attributes to override the original settings. Please see plugin settings for detailed shortcode attributes.
+= Good for every visitor =
 
-#### Compatibility
+* **No jQuery.** One small script and stylesheet, loaded only on pages that show a ticker.
+* Works with the keyboard and screen readers.
+* Respects visitors who turned off animations on their device.
+* Supports right-to-left languages.
 
-* This plugin is fully compatible with WordPress Version 4.6 and beyond and also compatible with any WordPress theme.
+= More =
 
-#### Support
+* Export, import and reset the settings.
+* Filters for developers.
+* WPML configuration for the label and messages.
 
-* Community support via the [support forums](https://wordpress.org/support/plugin/simple-posts-ticker) at WordPress.org.
+= Support and development =
 
-#### Contribute
-* Active development of this plugin is handled [on GitHub](https://github.com/iamsayan/simple-posts-ticker/).
-* Feel free to [fork the project on GitHub](https://github.com/iamsayan/simple-posts-ticker/) and submit your contributions via pull request.
+* Questions and bug reports: the [support forum](https://wordpress.org/support/plugin/simple-posts-ticker).
+* Development happens [on GitHub](https://github.com/iamsayan/simple-posts-ticker). Pull requests are welcome.
+* Like the plugin? Please leave a [5-star review](https://wordpress.org/support/plugin/simple-posts-ticker/reviews/?rate=5#new-post).
 
 == Installation ==
 
-1. Visit 'Plugins > Add New'
-1. Search for 'Simple Posts Ticker' and install it.
-1. Or you can upload the `simple-posts-ticker` folder to the `/wp-content/plugins/` directory manually.
-1. Activate Simple Posts Ticker from your Plugins page.
-1. After activation go to 'Settings > Simple Posts Ticker'.
-1. Configure settings according to your need and save changes.
+1. Go to **Plugins → Add New** and search for "Simple Posts Ticker". Or upload the `simple-posts-ticker` folder to `/wp-content/plugins/`.
+2. Activate the plugin from the **Plugins** screen.
+3. Go to **Settings → Simple Posts Ticker**, set up your ticker and click **Save Changes**.
+4. Add `[spt-posts-ticker]` to a page, post or widget with a **Shortcode** block.
 
 == Frequently Asked Questions ==
 
-= How to add this to your site? =
+= How do I add the ticker to my header, footer or sidebar? =
 
-If you want to add this somewhere else on your site, like header, footer, sidebar, etc, then probably the easiest way is to go to Appearance, Widgets, and place a text widget somewhere in your layout, and use the shortcode in that.
+Add a **Shortcode** block with `[spt-posts-ticker]` under **Appearance → Editor** (block themes) or **Appearance → Widgets** (classic themes). In a theme file, use `<?php echo do_shortcode( '[spt-posts-ticker]' ); ?>`.
 
-= Is this plugin support custom post types? =
+= Does it support custom post types? =
 
-Yes. this plugin automatically detects all custom post types and shows all of them as a drop down in plugin settings. You need to just select it from plugin settings.
+Yes. Every public post type is in the **Post type** list on the **Content** tab.
+
+= Can I show text that is not a post? =
+
+Yes. Write messages under **Tickers** in the admin menu, then set **Post type** to **Tickers (your own messages)**, or use `[spt-posts-ticker post_type="spt_ticker"]`.
+
+= Can I use several tickers with different settings? =
+
+Yes. Add attributes to the shortcode, for example `[spt-posts-ticker num_posts="3" label_text="News" ticker_direction="left"]`. The **Shortcode** tab lists all of them.
+
+= The ticker does not move. =
+
+Your device may ask websites for less motion ("Reduce motion" on macOS and iOS, "Animation effects" on Windows). The ticker follows that setting. For other causes, see [Troubleshooting](https://github.com/iamsayan/simple-posts-ticker/blob/master/docs/help/troubleshooting.md).
+
+= Will my ticker still work after updating from 1.x? =
+
+Yes. Settings, shortcodes and Tickers are kept. If you use custom code, read [Update to 2.0](https://github.com/iamsayan/simple-posts-ticker/blob/master/docs/help/update-to-2.md).
 
 == Screenshots ==
 
-1. Ticker Demo
-2. Post Type Options
-3. Label Options
-4. Configure Ticker
-5. Customize Styles
-6. Others Settings
-7. Shortcode Info
-8. Tools
+1. Two tickers on a page
+2. Content tab with the live preview
+3. Label tab
+4. Style tab
+5. Motion tab
+6. Advanced tab
+7. Shortcode tab
+8. Tools tab
 
 == Changelog ==
 
 If you like Simple Posts Ticker, please take a moment to [give a 5-star rating](https://wordpress.org/support/plugin/simple-posts-ticker/reviews/?rate=5#new-post). It helps to keep development and support going strong. Thank you!
+
+= 2.0.0 =
+Release Date: Unreleased
+
+**New**
+
+* Added: A redesigned settings screen that matches WordPress, with the tabs **Content**, **Label**, **Style**, **Motion**, **Advanced**, **Shortcode** and **Tools**.
+* Added: A live **Preview** that shows the ticker with your changes before you save them.
+* Added: **Order by** title and number of comments; the shortcode also accepts `menu_order`, `author`, `name`, `ID` and `none`.
+* Added: Visitors who turned off animations on their device get a strip they can scroll by hand.
+* Added: The ticker stops while someone moves through the titles with the keyboard, and brings the chosen title into view.
+* Added: Filter `spt_allowed_post_types`, and the post as second parameter of `spt_post_custom_redir_link`.
+* Added: Documentation for every setting, attribute and hook.
+
+**Improvements**
+
+* Improved: The plugin is rewritten from scratch. Your settings, shortcodes, Tickers and custom CSS classes keep working.
+* Improved: The ticker no longer needs jQuery or the jQuery Marquee library. Its script and stylesheet load only on pages that show a ticker.
+* Improved: With **Continuous flow**, copies are added until the titles fill the width, and a resized or hidden ticker adjusts itself.
+* Improved: Colors can be names, `rgb()`, `hsl()` and CSS variables, and sizes can use `calc()`.
+* Improved: **Custom CSS** has a code editor and loads only on pages with a ticker.
+* Improved: The requests for a review or donation show only on the Dashboard and Plugins screens.
+* Changed: WordPress 5.6 and PHP 7.4 are now required.
+
+**Bug fixes**
+
+* Fixed: With several tickers on one page, all of them used the settings and titles of the first one.
+* Fixed: A custom `css_class` stopped the ticker from moving.
+* Fixed: `order_by="random"` did not work; only `rand` did.
+* Fixed: **Reset Settings** also deleted all published Tickers for good, without saying so. They are now kept.
+* Fixed: **Delete data on uninstall** left drafts and other unpublished Tickers behind.
+* Fixed: Long titles and excerpts with accents or non-Latin letters could end in a broken character.
+* Fixed: `post_info_start` and `post_info_end` were swapped when the info stood before the title.
+* Fixed: A saved category hid all results when a shortcode asked for another post type.
+* Fixed: Backslashes were removed from **Custom CSS**, so rules like `content: "\2014"` did not work.
+* Fixed: **Fixed speed** was not the entered number of pixels per second with **Continuous flow**.
+* Fixed: The request for a review was shown only to people who had already dismissed it.
+
+**Security**
+
+* Security: Authors could use the shortcode to list titles of post types that are not public, such as orders or form entries. Only public post types and Tickers are shown now.
+* Security: Authors could add any CSS to the page through shortcode attributes. Colors, sizes and class names are now checked.
+* Security: Settings were saved and imported without checks. Every value is now checked when it is saved, imported and read.
+* Security: Custom CSS can no longer close its style tag.
+* Security: Links that open in a new tab have `rel="noopener"`.
 
 = 1.1.6 =
 Release Date: September 2, 2023
@@ -103,56 +164,11 @@ Release Date: December 21, 2019
 * Added: `Include` & `Exclude` shortcode parameters to include and exclude posts respectively.
 * Improved: Query Input using sanitization.
 
-= 1.1.3 =
-Release Date: December 20, 2019
-
-* Added: New shortcode paarameters `css_class` & `ticker_loop`.
-* Improved: The Marquee script loading mechanism.
-* Improved: The Compatibility with RTL websites.
-* Improved: Compatibility with WordPress jQuery.
-* Fixed: Some duplicate CSS classes.
-* Fixed: Plugin settings JS Warning in Browser Console.
-
-= 1.1.2 =
-Release Date: December 10, 2019
-
-* Added: Option to set Post Info position.
-* Improved: Marquee loading time.
-* Improved: Post Query Mechanism.
-* Improved: Admin UI.
-* Improved: Custom CSS Output.
-* Fixed: Wrong Tooltip text.
-* Fixed: Minor Plugin settings JS problem.
-
-= 1.1.1 =
-Release Date: December 9, 2019
-
-* NEW: `Ticker` Post Type.
-* Improvement: Added option to enable/disable links.
-* Improvement: Admin UI.
-* Improvement: Uninstallation Process.
-
-= 1.1.0 =
-Release Date: December 8, 2019
-
-IMPORTANT: Please reconfigure the plugin settings after successful plugin update.
-
-* NEW: RTL Support.
-* Improvement: This plugin will now use jQuery Marquee Plugin.
-* Improvement: Admin Settings become more user friendly now.
-* Improvement: It is now possible to Import or Export plugin settings.
-* Fixed: Some minor CSS issues.
-* Fixed: Some broken links.
-* Fixed: Some untranslated strings.
-* Removed: Some unnessary files.
-* Compatibility with WordPress 5.3.
-* Other minor improvements and fixes.
-
 = Other Versions =
 
 * View the <a href="https://plugins.svn.wordpress.org/simple-posts-ticker/trunk/changelog.txt" target="_blank">Changelog</a> file.
 
 == Upgrade Notice ==
 
-= 1.1.1 =
-In this release, we introduce some major changes in this plugin and also make this plugin compatible with WordPress 5.3. IMPORTANT: Please reconfigure the plugin settings after successful plugin update.
+= 2.0.0 =
+Rewritten, with security fixes, a new settings screen and no jQuery. Settings and shortcodes are kept. Needs WordPress 5.6 and PHP 7.4.

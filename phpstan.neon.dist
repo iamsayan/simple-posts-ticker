@@ -1,0 +1,21 @@
+# PHPStan settings. Install with `composer tools`, run with `composer analyze`.
+parameters:
+	level: 8
+	phpVersion:
+		min: 70400
+		max: 80699
+	paths:
+		- simple-posts-ticker.php
+		- functions.php
+		- uninstall.php
+		- inc
+		- templates
+	bootstrapFiles:
+		- tools/phpstan-bootstrap.php
+	ignoreErrors:
+		# These two files check for old PHP versions, which phpVersion rules out.
+		-
+			identifier: smaller.alwaysFalse
+			paths:
+				- simple-posts-ticker.php
+				- uninstall.php

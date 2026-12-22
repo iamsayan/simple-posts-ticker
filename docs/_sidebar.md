@@ -1,0 +1,22 @@
+- [Home](/README.md)
+- **Getting started**
+  - [Introduction](/getting-started/introduction.md)
+  - [Installation](/getting-started/installation.md)
+  - [Quick start](/getting-started/quick-start.md)
+- **Using the ticker**
+  - [Shortcode](/using-the-ticker/shortcode.md)
+  - [Choose the posts](/using-the-ticker/choose-posts.md)
+  - [Your own messages](/using-the-ticker/own-messages.md)
+  - [Movement and speed](/using-the-ticker/movement.md)
+  - [Styling](/using-the-ticker/styling.md)
+- **Settings**
+  - [Settings reference](/settings/reference.md)
+- **Help**
+  - [FAQ](/help/faq.md)
+  - [Troubleshooting](/help/troubleshooting.md)
+  - [Update to 2.0](/help/update-to-2.md)
+  - [Changelog](/help/changelog.md)
+- **Developers**
+  - [Hooks](/developers/hooks.md)
+  - [PHP and JavaScript](/developers/php-and-javascript.md)
+  - [Data reference](/developers/data-reference.md)

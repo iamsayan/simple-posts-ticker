@@ -1,0 +1,87 @@
+/*
+ * Simple Posts Ticker.
+ * The look comes from CSS variables that Frontend\Renderer sets on the container.
+ */
+
+.spt-container {
+	box-sizing: border-box;
+	display: flex;
+	width: 100%;
+	overflow: hidden;
+	border: var(--spt-border, 0);
+	border-radius: var(--spt-radius, 0);
+}
+
+.spt-container.spt-label-right {
+	flex-direction: row-reverse;
+}
+
+.spt-label {
+	flex: none;
+	display: flex;
+	align-items: center;
+	margin: var(--spt-label-margin, 0);
+	padding: var(--spt-label-padding, 0 10px);
+	font-size: var(--spt-label-size, 100%);
+	white-space: nowrap;
+	color: var(--spt-label-color, inherit);
+	background-color: var(--spt-label-bg, transparent);
+	border-radius: var(--spt-radius, 0);
+}
+
+.spt-marquee {
+	flex: 1 1 0;
+	min-width: 0;
+	margin: var(--spt-margin, 0);
+	padding: var(--spt-padding, 0);
+	overflow: hidden;
+	font-size: var(--spt-size, 100%);
+	white-space: nowrap;
+	color: var(--spt-color, inherit);
+	background-color: var(--spt-bg, transparent);
+}
+
+.spt-track {
+	display: flex;
+	width: max-content;
+}
+
+.spt-group {
+	flex: none;
+	display: flex;
+}
+
+.spt-item {
+	flex: none;
+	padding: var(--spt-item-padding, 0 10px);
+}
+
+.spt-container .spt-item .spt-link {
+	color: var(--spt-link-color, inherit);
+}
+
+.spt-separator {
+	white-space: pre;
+}
+
+.spt-postinfo {
+	color: var(--spt-info-color, inherit);
+}
+
+/* Right-to-left sites: the strip is laid out left to right, the text is not. */
+.spt-rtl {
+	direction: ltr;
+}
+
+.spt-rtl .spt-label,
+.spt-rtl .spt-item {
+	direction: rtl;
+	unicode-bidi: isolate;
+}
+
+/* No motion wanted: ticker.js does not start and the strip can be scrolled. */
+@media (prefers-reduced-motion: reduce) {
+	.spt-marquee {
+		overflow-x: auto;
+	}
+}

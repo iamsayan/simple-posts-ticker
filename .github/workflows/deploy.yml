@@ -3,17 +3,72 @@ name: Deploy to WordPress.org
 on:
   release:
     types: [published]
-    
+
 jobs:
-  deploy:
-    name: New release
+  checks:
+    name: Checks
+    # Pre-releases never go to wordpress.org.
+    if: ${{ !github.event.release.prerelease }}
     runs-on: ubuntu-latest
-    environment: wp.org plugin
-    
+    permissions:
+      contents: read
+
     steps:
     - name: Checkout code
-      uses: actions/checkout@v3
-      
+      uses: actions/checkout@v7
+
+    - name: Set up PHP
+      uses: shivammathur/setup-php@v2
+      with:
+        php-version: '8.3'
+        coverage: none
+
+    - name: Set up Node.js
+      uses: actions/setup-node@v7
+      with:
+        node-version: 24
+        cache: npm
+
+    - name: Check that the versions match the tag
+      env:
+        TAG: ${{ github.event.release.tag_name }}
+      run: |
+        version="${TAG#v}"
+        header=$(sed -nE 's/^ \* Version: +([^ ]+)$/\1/p' simple-posts-ticker.php)
+        constant=$(sed -nE "s/^define\( 'SPT_PLUGIN_VERSION', '([^']+)' \);$/\1/p" simple-posts-ticker.php)
+        stable=$(sed -nE 's/^Stable tag: +([^ ]+)$/\1/p' readme.txt)
+        echo "tag $version, header $header, constant $constant, stable tag $stable"
+        [ "$version" = "$header" ] && [ "$version" = "$constant" ] && [ "$version" = "$stable" ]
+
+    - name: Coding standards and static analysis
+      run: |
+        composer tools -- --no-interaction --no-progress
+        composer lint
+        composer analyze -- --no-progress
+
+    - name: Check that the minified files are up to date
+      run: |
+        npm ci
+        npm run build
+        git diff --exit-code -- assets
+
+  deploy:
+    name: New release
+    needs: checks
+    runs-on: ubuntu-latest
+    environment: wp.org plugin
+    permissions:
+      contents: write # upload the zip to the GitHub release
+
+    steps:
+    - name: Install Subversion
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y subversion
+
+    - name: Checkout code
+      uses: actions/checkout@v7
+
     - name: WordPress Plugin Deploy
       id: deploy
       uses: 10up/action-wordpress-plugin-deploy@stable
@@ -23,13 +78,11 @@ jobs:
         SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
         SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
         SLUG: simple-posts-ticker
-        
+
     - name: Upload release asset
-      uses: actions/upload-release-asset@v1
       env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      with:
-        upload_url: ${{ github.event.release.upload_url }}
-        asset_path: ${{ steps.deploy.outputs.zip-path }}
-        asset_name: ${{ github.event.repository.name }}.zip
-        asset_content_type: application/zip
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        TAG: ${{ github.event.release.tag_name }}
+        ZIP_PATH: ${{ steps.deploy.outputs.zip-path }}
+      # The asset is named after the file: simple-posts-ticker.zip (the SLUG above).
+      run: gh release upload "$TAG" "$ZIP_PATH" --clobber --repo "$GITHUB_REPOSITORY"

@@ -1,4 +1,6 @@
-node_modules
-todo
-/assets/block-editor/build/
-/blocks/build/
+node_modules/
+/tools/vendor/
+/dist/
+.DS_Store
+.idea
+.vscode

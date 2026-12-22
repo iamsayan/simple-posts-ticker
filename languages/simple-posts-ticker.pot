@@ -1,1110 +1,1005 @@
-#, fuzzy
+# Copyright (C) 2026 Sayan Datta
+# This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
-"Project-Id-Version: Simple Posts Ticker\n"
-"POT-Creation-Date: 2019-12-10 23:43+0530\n"
-"PO-Revision-Date: 2019-03-21 09:20+0530\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.2\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
-"X-Poedit-WPHeader: simple-posts-ticker.php\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
-"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: *.js\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-22T16:31:18+00:00\n"
+"Project-Id-Version: Simple Posts Ticker 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simple-posts-ticker\n"
+"X-Domain: simple-posts-ticker\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
-#: admin/donate.php:28
-msgid ""
-"Hey, I noticed you've been using Simple Posts Ticker for more than 2 week – "
-"that’s awesome! If you like Simple Posts Ticker and you are satisfied with "
-"the plugin, isn’t that worth a coffee or two? Please consider donating. "
-"Donations help me to continue support and development of this free plugin! "
-"Thank you very much!"
-msgstr ""
-
-#: admin/donate.php:29
-msgid "Donate Now"
-msgstr ""
-
-#: admin/donate.php:30
-msgid "I already donated"
-msgstr ""
-
-#: admin/donate.php:31 admin/notice.php:31
-msgid "Nope&#44; maybe later"
-msgstr ""
-
-#: admin/donate.php:32
-msgid "I don't want to donate"
-msgstr ""
-
-#. Plugin Name of the plugin/theme
-#: admin/elementor/widgets/ticker.php:38 simple-posts-ticker.php:141
+#. Plugin Name of the plugin
+#: simple-posts-ticker.php:3
+#: inc/Admin/SettingsPage.php:53
+#: templates/settings.php:52
 msgid "Simple Posts Ticker"
 msgstr ""
 
-#: admin/elementor/widgets/ticker.php:85
-msgid "Content"
+#. Plugin URI of the plugin
+#: simple-posts-ticker.php:4
+msgid "https://wordpress.org/plugins/simple-posts-ticker/"
 msgstr ""
 
-#: admin/elementor/widgets/ticker.php:92
-msgid "Title"
+#. Description of the plugin
+#: simple-posts-ticker.php:5
+msgid "Shows your latest posts, or your own messages, in a scrolling news ticker. Add it anywhere with a shortcode."
 msgstr ""
 
-#: admin/elementor/widgets/ticker.php:102
+#. Author of the plugin
+#: simple-posts-ticker.php:9
+msgid "Sayan Datta"
+msgstr ""
+
+#. Author URI of the plugin
+#: simple-posts-ticker.php:10
+msgid "https://www.sayandatta.co.in"
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:26
+#: inc/Admin/Layout.php:71
+msgid "Posts"
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:27
+msgid "Number of posts; -1 shows all."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:28
+msgid "Post type, or several separated by commas. \"spt_ticker\" shows your own messages."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:29
+msgid "date, modified, title, comment_count, menu_order or random."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:30
+msgid "DESC or ASC."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:31
+msgid "Category IDs separated by commas; 0 means all."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:32
+msgid "Category slugs separated by commas. Replaces category."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:33
+msgid "Show only these post IDs."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:34
+msgid "Leave out these post IDs."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:36
+#: inc/Admin/Layout.php:109
+msgid "Links"
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:37
+msgid "Link the titles: yes or no."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:38
+msgid "_self (same tab) or _blank (new tab)."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:39
+msgid "Add nofollow: yes or no."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:40
+msgid "Extra CSS classes for the links."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:42
+#: inc/Admin/Layout.php:131
+msgid "Post info"
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:43
+msgid "none, pub_date, mod_date, pub_author, mod_author or excerpt."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:44
+msgid "left (before the title) or right."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:45
+msgid "Text between title and info."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:46
+msgid "Text before the info, such as \"(\"."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:47
+msgid "Text after the info, such as \")\"."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:48
+msgid "Color of the info."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:50
+#: inc/Admin/Layout.php:38
+#: inc/Admin/Layout.php:195
+msgid "Label"
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:51
+msgid "Show the label: yes or no."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:52
+msgid "Text of the label."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:53
+msgid "left or right."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:54
+msgid "Font size."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:55
+#: inc/Admin/Layout.php:240
+msgid "Space around the label."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:56
+msgid "Space inside the label."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:57
+#: inc/Admin/AttributeReference.php:65
+msgid "Text color."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:58
+#: inc/Admin/AttributeReference.php:66
+msgid "Background color."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:60
+#: inc/Admin/Layout.php:43
 msgid "Style"
 msgstr ""
 
-#: admin/elementor/widgets/ticker.php:110
-msgid "Text Transform"
+#: inc/Admin/AttributeReference.php:61
+msgid "Font size of the titles."
 msgstr ""
 
-#: admin/elementor/widgets/ticker.php:114 admin/settings-fields.php:208
-#: admin/settings-fields.php:499
+#: inc/Admin/AttributeReference.php:62
+#: inc/Admin/Layout.php:281
+msgid "Space around the moving area."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:63
+msgid "Space inside the moving area."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:64
+msgid "Space around each title."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:67
+msgid "none, solid, dotted, dashed or double."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:68
+msgid "Border width."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:69
+msgid "Rounded corners."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:70
+msgid "Border color."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:71
+msgid "Extra CSS classes for the moving area."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:73
+#: inc/Admin/Layout.php:48
+msgid "Motion"
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:74
+msgid "left (right to left) or right (left to right)."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:75
+msgid "Continuous flow: true or false."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:76
+msgid "Fewest copies of the titles with continuous flow."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:77
+msgid "Pause on hover: true or false."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:78
+msgid "Start in view: true or false."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:79
+msgid "Milliseconds to cross the ticker."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:80
+msgid "Pixels per second. Replaces ticker_duration."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:81
+msgid "Milliseconds before the ticker starts."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:83
+msgid "Empty ticker"
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:84
+msgid "none (show nothing) or text (show a message)."
+msgstr ""
+
+#: inc/Admin/AttributeReference.php:85
+msgid "The message."
+msgstr ""
+
+#: inc/Admin/Layout.php:33
+msgid "Content"
+msgstr ""
+
+#: inc/Admin/Layout.php:53
+msgid "Advanced"
+msgstr ""
+
+#: inc/Admin/Layout.php:72
+msgid "Which posts the ticker shows, and in what order."
+msgstr ""
+
+#: inc/Admin/Layout.php:75
+msgid "Post type"
+msgstr ""
+
+#: inc/Admin/Layout.php:76
+msgid "Choose Tickers to show your own messages, written under Tickers in the admin menu."
+msgstr ""
+
+#: inc/Admin/Layout.php:80
+msgid "Categories"
+msgstr ""
+
+#: inc/Admin/Layout.php:81
+msgid "Show only posts from these categories. Choose none to show all."
+msgstr ""
+
+#: inc/Admin/Layout.php:85
+msgid "Number of posts"
+msgstr ""
+
+#: inc/Admin/Layout.php:86
+msgid "Enter -1 to show every matching post."
+msgstr ""
+
+#: inc/Admin/Layout.php:89
+msgid "Order by"
+msgstr ""
+
+#: inc/Admin/Layout.php:91
+#: inc/Admin/Layout.php:138
+msgid "Published date"
+msgstr ""
+
+#: inc/Admin/Layout.php:92
+#: inc/Admin/Layout.php:139
+msgid "Modified date"
+msgstr ""
+
+#: inc/Admin/Layout.php:93
+msgid "Title"
+msgstr ""
+
+#: inc/Admin/Layout.php:94
+msgid "Number of comments"
+msgstr ""
+
+#: inc/Admin/Layout.php:95
+msgid "Random"
+msgstr ""
+
+#: inc/Admin/Layout.php:99
+msgid "Order"
+msgstr ""
+
+#: inc/Admin/Layout.php:101
+msgid "Descending (newest first)"
+msgstr ""
+
+#: inc/Admin/Layout.php:102
+msgid "Ascending (oldest first)"
+msgstr ""
+
+#: inc/Admin/Layout.php:110
+msgid "What happens when a visitor clicks a title."
+msgstr ""
+
+#: inc/Admin/Layout.php:113
+msgid "Link the titles"
+msgstr ""
+
+#: inc/Admin/Layout.php:116
+msgid "Open links in"
+msgstr ""
+
+#: inc/Admin/Layout.php:118
+msgid "The same tab"
+msgstr ""
+
+#: inc/Admin/Layout.php:119
+msgid "A new tab"
+msgstr ""
+
+#: inc/Admin/Layout.php:124
+msgid "Add nofollow"
+msgstr ""
+
+#: inc/Admin/Layout.php:125
+msgid "Ask search engines not to follow these links."
+msgstr ""
+
+#: inc/Admin/Layout.php:132
+msgid "A detail shown next to each title."
+msgstr ""
+
+#: inc/Admin/Layout.php:135
+#: inc/Admin/Layout.php:169
+msgid "Show"
+msgstr ""
+
+#: inc/Admin/Layout.php:137
+#: inc/Admin/Layout.php:171
+msgid "Nothing"
+msgstr ""
+
+#: inc/Admin/Layout.php:140
+msgid "Author"
+msgstr ""
+
+#: inc/Admin/Layout.php:141
+msgid "Last modified by"
+msgstr ""
+
+#: inc/Admin/Layout.php:142
+msgid "Excerpt"
+msgstr ""
+
+#: inc/Admin/Layout.php:146
+#: inc/Admin/Layout.php:207
+msgid "Position"
+msgstr ""
+
+#: inc/Admin/Layout.php:148
+msgid "Before the title"
+msgstr ""
+
+#: inc/Admin/Layout.php:149
+msgid "After the title"
+msgstr ""
+
+#: inc/Admin/Layout.php:154
+msgid "Separator"
+msgstr ""
+
+#: inc/Admin/Layout.php:155
+msgid "Text between the title and the info. Spaces count."
+msgstr ""
+
+#: inc/Admin/Layout.php:159
+msgid "Info color"
+msgstr ""
+
+#: inc/Admin/Layout.php:165
+msgid "When no posts match"
+msgstr ""
+
+#: inc/Admin/Layout.php:172
+msgid "A message"
+msgstr ""
+
+#: inc/Admin/Layout.php:176
+msgid "Message"
+msgstr ""
+
+#: inc/Admin/Layout.php:177
+#: inc/Frontend/Renderer.php:148
+msgid "There are no matching posts to show"
+msgstr ""
+
+#: inc/Admin/Layout.php:196
+msgid "The fixed text beside the moving titles."
+msgstr ""
+
+#: inc/Admin/Layout.php:199
+msgid "Show the label"
+msgstr ""
+
+#: inc/Admin/Layout.php:202
+msgid "Text"
+msgstr ""
+
+#: inc/Admin/Layout.php:203
+#: inc/Frontend/Renderer.php:69
+msgid "Latest Posts"
+msgstr ""
+
+#: inc/Admin/Layout.php:209
+msgid "Left"
+msgstr ""
+
+#: inc/Admin/Layout.php:210
+msgid "Right"
+msgstr ""
+
+#: inc/Admin/Layout.php:217
+msgid "Label look"
+msgstr ""
+
+#: inc/Admin/Layout.php:218
+msgid "Leave a color empty to use the color of your theme."
+msgstr ""
+
+#: inc/Admin/Layout.php:221
+#: inc/Admin/Layout.php:262
+msgid "Text color"
+msgstr ""
+
+#: inc/Admin/Layout.php:225
+#: inc/Admin/Layout.php:265
+msgid "Background color"
+msgstr ""
+
+#: inc/Admin/Layout.php:229
+#: inc/Admin/Layout.php:268
+msgid "Font size"
+msgstr ""
+
+#: inc/Admin/Layout.php:230
+#: inc/Admin/Layout.php:269
+msgid "For example 100%, 16px or 1.2em."
+msgstr ""
+
+#: inc/Admin/Layout.php:234
+#: inc/Admin/Layout.php:276
+msgid "Padding"
+msgstr ""
+
+#: inc/Admin/Layout.php:235
+msgid "Space inside the label. \"0 10px\" adds 10 pixels left and right."
+msgstr ""
+
+#: inc/Admin/Layout.php:239
+#: inc/Admin/Layout.php:280
+msgid "Margin"
+msgstr ""
+
+#: inc/Admin/Layout.php:258
+msgid "Titles"
+msgstr ""
+
+#: inc/Admin/Layout.php:259
+msgid "The moving part of the ticker."
+msgstr ""
+
+#: inc/Admin/Layout.php:272
+msgid "Space around each title"
+msgstr ""
+
+#: inc/Admin/Layout.php:273
+msgid "\"0 10px\" adds 10 pixels left and right of every title."
+msgstr ""
+
+#: inc/Admin/Layout.php:277
+msgid "Space inside the moving area. \"8px 0\" makes the ticker taller."
+msgstr ""
+
+#: inc/Admin/Layout.php:286
+msgid "Border"
+msgstr ""
+
+#: inc/Admin/Layout.php:290
+msgid "Border style"
+msgstr ""
+
+#: inc/Admin/Layout.php:292
 msgid "None"
 msgstr ""
 
-#: admin/elementor/widgets/ticker.php:115
-msgid "UPPERCASE"
+#: inc/Admin/Layout.php:293
+msgid "Solid"
 msgstr ""
 
-#: admin/elementor/widgets/ticker.php:116
-msgid "lowercase"
+#: inc/Admin/Layout.php:294
+msgid "Dotted"
 msgstr ""
 
-#: admin/elementor/widgets/ticker.php:117
-msgid "Capitalize"
+#: inc/Admin/Layout.php:295
+msgid "Dashed"
 msgstr ""
 
-#: admin/meta-box.php:22
-msgid "Custom URL"
+#: inc/Admin/Layout.php:296
+msgid "Double"
 msgstr ""
 
-#: admin/notice.php:28
-msgid ""
-"Hey, I noticed you've been using Simple Posts Ticker for more than 1 week – "
-"that’s awesome! Could you please do me a BIG favor and give it a <strong>5-"
-"star</strong> rating on WordPress? Just to help me spread the word and boost "
-"my motivation."
+#: inc/Admin/Layout.php:300
+msgid "Border width"
 msgstr ""
 
-#: admin/notice.php:29
-msgid "Ok, you deserve it"
+#: inc/Admin/Layout.php:304
+msgid "Border color"
 msgstr ""
 
-#: admin/notice.php:30
+#: inc/Admin/Layout.php:305
+msgid "Leave empty to use the background color of the label."
+msgstr ""
+
+#: inc/Admin/Layout.php:309
+msgid "Rounded corners"
+msgstr ""
+
+#: inc/Admin/Layout.php:310
+msgid "For example 4px. 0px gives square corners."
+msgstr ""
+
+#: inc/Admin/Layout.php:325
+msgid "Movement"
+msgstr ""
+
+#: inc/Admin/Layout.php:326
+msgid "Visitors who turned off animations on their device see a strip they can scroll by hand."
+msgstr ""
+
+#: inc/Admin/Layout.php:329
+msgid "Direction"
+msgstr ""
+
+#: inc/Admin/Layout.php:331
+msgid "Right to left"
+msgstr ""
+
+#: inc/Admin/Layout.php:332
+msgid "Left to right"
+msgstr ""
+
+#: inc/Admin/Layout.php:336
+msgid "Continuous flow"
+msgstr ""
+
+#: inc/Admin/Layout.php:337
+msgid "Repeat the titles without a gap, instead of waiting until the last one has left."
+msgstr ""
+
+#: inc/Admin/Layout.php:340
+msgid "Copies"
+msgstr ""
+
+#: inc/Admin/Layout.php:341
+msgid "The fewest times the titles are repeated. More are added when needed to fill the width."
+msgstr ""
+
+#: inc/Admin/Layout.php:345
+msgid "Pause on hover"
+msgstr ""
+
+#: inc/Admin/Layout.php:346
+msgid "Makes the titles easier to read and click."
+msgstr ""
+
+#: inc/Admin/Layout.php:349
+msgid "Start in view"
+msgstr ""
+
+#: inc/Admin/Layout.php:350
+msgid "Show the titles at once, instead of moving them in from the edge."
+msgstr ""
+
+#: inc/Admin/Layout.php:355
+msgid "Timing"
+msgstr ""
+
+#: inc/Admin/Layout.php:359
+msgid "Duration"
+msgstr ""
+
+#: inc/Admin/Layout.php:360
+#: inc/Admin/Layout.php:370
+msgid "ms"
+msgstr ""
+
+#: inc/Admin/Layout.php:361
+msgid "Time a title needs to cross the ticker. A higher number is slower; wide screens move faster."
+msgstr ""
+
+#: inc/Admin/Layout.php:364
+msgid "Fixed speed"
+msgstr ""
+
+#: inc/Admin/Layout.php:365
+msgid "px per second"
+msgstr ""
+
+#: inc/Admin/Layout.php:366
+msgid "The same speed on every screen. Replaces Duration; 0 turns it off."
+msgstr ""
+
+#: inc/Admin/Layout.php:369
+msgid "Delay before start"
+msgstr ""
+
+#: inc/Admin/Layout.php:385
+msgid "Custom CSS"
+msgstr ""
+
+#: inc/Admin/Layout.php:386
+msgid "Loaded on pages that show a ticker. Enter only the rules, without a style tag. The preview does not use it."
+msgstr ""
+
+#: inc/Admin/Layout.php:389
+msgid "CSS"
+msgstr ""
+
+#: inc/Admin/Layout.php:395
+msgid "Uninstall"
+msgstr ""
+
+#: inc/Admin/Layout.php:399
+msgid "Delete data on uninstall"
+msgstr ""
+
+#: inc/Admin/Layout.php:400
+msgid "When you delete the plugin, also delete these settings and all Tickers. This cannot be undone."
+msgstr ""
+
+#: inc/Admin/Layout.php:427
+msgid "Tickers (your own messages)"
+msgstr ""
+
+#: inc/Admin/Notices.php:84
+msgid "Simple Posts Ticker is ready."
+msgstr ""
+
+#: inc/Admin/Notices.php:86
+msgid "Set up your ticker"
+msgstr ""
+
+#: inc/Admin/Notices.php:103
+msgid "You have used Simple Posts Ticker for more than a week. Could you give it a 5-star rating on WordPress.org? It helps others find the plugin."
+msgstr ""
+
+#: inc/Admin/Notices.php:105
+msgid "Rate the plugin"
+msgstr ""
+
+#: inc/Admin/Notices.php:106
 msgid "I already did"
 msgstr ""
 
-#: admin/notice.php:32
-msgid "I don't want to rate"
+#: inc/Admin/Notices.php:111
+msgid "Do you like Simple Posts Ticker? A small donation helps to keep this free plugin supported."
 msgstr ""
 
-#: admin/post-type.php:18
+#: inc/Admin/Notices.php:113
+#: inc/Admin/PluginLinks.php:57
+msgid "Donate"
+msgstr ""
+
+#: inc/Admin/Notices.php:114
+msgid "I already donated"
+msgstr ""
+
+#: inc/Admin/Notices.php:126
+#: inc/Admin/Tools.php:154
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: inc/Admin/Notices.php:196
+msgid "Maybe later"
+msgstr ""
+
+#: inc/Admin/PluginLinks.php:37
+msgid "Settings"
+msgstr ""
+
+#: inc/Admin/PluginLinks.php:55
+#: templates/settings.php:40
+msgid "Documentation"
+msgstr ""
+
+#: inc/Admin/PluginLinks.php:56
+#: templates/settings.php:41
+msgid "Support"
+msgstr ""
+
+#: inc/Admin/Preview.php:57
+msgid "No published posts match these settings, so the ticker is hidden."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:96
+msgid "Unsaved changes"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:97
+msgid "Saving…"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:98
+msgid "Settings saved"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:99
+msgid "Not saved. Reload the page and try again."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:100
+msgid "The preview could not be loaded."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:101
+msgid "Copied"
+msgstr ""
+
+#: inc/Admin/Tools.php:96
+msgid "Settings imported."
+msgstr ""
+
+#: inc/Admin/Tools.php:97
+msgid "Settings reset to the defaults."
+msgstr ""
+
+#: inc/Admin/Tools.php:98
+msgid "Nothing was imported. Choose a .json file exported from Simple Posts Ticker."
+msgstr ""
+
+#: inc/Content/LinkMetaBox.php:40
+#: inc/Content/LinkMetaBox.php:52
+msgid "Custom URL"
+msgstr ""
+
+#: inc/Content/LinkMetaBox.php:55
+msgid "Where the message links to. Leave empty for a message without a link."
+msgstr ""
+
+#: inc/Content/TickerPostType.php:38
 msgctxt "Post Type General Name"
 msgid "Tickers"
 msgstr ""
 
-#: admin/post-type.php:19
+#: inc/Content/TickerPostType.php:39
 msgctxt "Post Type Singular Name"
 msgid "Ticker"
 msgstr ""
 
-#: admin/post-type.php:20 admin/post-type.php:21 admin/settings-fields.php:39
-msgid "Tickers"
-msgstr ""
-
-#: admin/post-type.php:22
-msgid "Ticker Archives"
-msgstr ""
-
-#: admin/post-type.php:23
-msgid "Ticker Attributes"
-msgstr ""
-
-#: admin/post-type.php:24
-msgid "Parent Item:"
-msgstr ""
-
-#: admin/post-type.php:25
+#: inc/Content/TickerPostType.php:40
 msgid "All Tickers"
 msgstr ""
 
-#: admin/post-type.php:26
-msgid "Add New Ticker"
-msgstr ""
-
-#: admin/post-type.php:27
+#: inc/Content/TickerPostType.php:41
 msgid "Add New"
 msgstr ""
 
-#: admin/post-type.php:28
+#: inc/Content/TickerPostType.php:42
+msgid "Add New Ticker"
+msgstr ""
+
+#: inc/Content/TickerPostType.php:43
 msgid "New Ticker"
 msgstr ""
 
-#: admin/post-type.php:29
+#: inc/Content/TickerPostType.php:44
 msgid "Edit Ticker"
 msgstr ""
 
-#: admin/post-type.php:30
-msgid "Update Ticker"
+#: inc/Content/TickerPostType.php:45
+msgid "Search Tickers"
 msgstr ""
 
-#: admin/post-type.php:31
-msgid "View Ticker"
+#: inc/Content/TickerPostType.php:46
+msgid "No tickers found."
 msgstr ""
 
-#: admin/post-type.php:32
-msgid "View Tickers"
+#: inc/Content/TickerPostType.php:47
+msgid "No tickers found in Trash."
 msgstr ""
 
-#: admin/post-type.php:33
-msgid "Search Ticker"
-msgstr ""
-
-#: admin/post-type.php:34
-msgid "Not found"
-msgstr ""
-
-#: admin/post-type.php:35
-msgid "Not found in Trash"
-msgstr ""
-
-#: admin/post-type.php:36
-msgid "Featured Image"
-msgstr ""
-
-#: admin/post-type.php:37
-msgid "Set featured image"
-msgstr ""
-
-#: admin/post-type.php:38
-msgid "Remove featured image"
-msgstr ""
-
-#: admin/post-type.php:39
-msgid "Use as featured image"
-msgstr ""
-
-#: admin/post-type.php:40
-msgid "Insert into ticker"
-msgstr ""
-
-#: admin/post-type.php:41
-msgid "Uploaded to this ticker"
-msgstr ""
-
-#: admin/post-type.php:42
-msgid "Tickers list"
-msgstr ""
-
-#: admin/post-type.php:43
-msgid "Tickers list navigation"
-msgstr ""
-
-#: admin/post-type.php:44
+#: inc/Content/TickerPostType.php:48
 msgid "Filter tickers list"
 msgstr ""
 
-#: admin/post-type.php:47 admin/settings-page.php:25
-msgid "Ticker"
+#: inc/Content/TickerPostType.php:49
+msgid "Tickers list navigation"
 msgstr ""
 
-#: admin/post-type.php:48
-msgid "Frontend Tickers"
+#: inc/Content/TickerPostType.php:50
+msgid "Tickers list"
 msgstr ""
 
-#: admin/settings-fields.php:17
-msgid "Set the number of posts you want to show in ticker."
+#: inc/Content/TickerPostType.php:52
+msgid "Messages for the posts ticker."
 msgstr ""
 
-#: admin/settings-fields.php:42
-msgid "Select the type of post you want to show in ticker."
+#: simple-posts-ticker.php:42
+msgid "Simple Posts Ticker needs PHP 7.4 or newer. Please ask your host to update PHP."
 msgstr ""
 
-#: admin/settings-fields.php:53
-msgid "Published Date"
-msgstr ""
-
-#: admin/settings-fields.php:54
-msgid "Modified Date"
-msgstr ""
-
-#: admin/settings-fields.php:55
-msgid "Random"
-msgstr ""
-
-#: admin/settings-fields.php:64
-msgid "Select the query method of getting posts from database."
-msgstr ""
-
-#: admin/settings-fields.php:75
-msgid "Decending"
-msgstr ""
-
-#: admin/settings-fields.php:76
-msgid "Ascending"
-msgstr ""
-
-#: admin/settings-fields.php:85
-msgid "Select the post display order from here."
-msgstr ""
-
-#: admin/settings-fields.php:107
-msgid ""
-"Select the category you want to get posts from that to show on Posts Ticker. "
-"Leave blank if you want to include all category."
-msgstr ""
-
-#: admin/settings-fields.php:118 admin/settings-fields.php:346
-#: admin/settings-fields.php:385 admin/settings-fields.php:415
-#: admin/settings-fields.php:457
-msgid "Yes"
-msgstr ""
-
-#: admin/settings-fields.php:119 admin/settings-fields.php:347
-#: admin/settings-fields.php:386 admin/settings-fields.php:416
-#: admin/settings-fields.php:458
-msgid "No"
-msgstr ""
-
-#: admin/settings-fields.php:128
-msgid "Select the Posts Ticker label visibility from here."
-msgstr ""
-
-#: admin/settings-fields.php:139 admin/settings-fields.php:478
-msgid "Left Side"
-msgstr ""
-
-#: admin/settings-fields.php:140 admin/settings-fields.php:479
-msgid "Right Side"
-msgstr ""
-
-#: admin/settings-fields.php:149
-msgid "Select the Posts Ticker Label visibility from here."
-msgstr ""
-
-#: admin/settings-fields.php:158
-msgid "Set the Message/Label to show before the Posts Ticker"
-msgstr ""
-
-#: admin/settings-fields.php:167
-msgid "Set the font size of Posts Ticker Label from here. You can use px/em/%."
-msgstr ""
-
-#: admin/settings-fields.php:176
-msgid ""
-"Set the margin of the Ticker Label from here. Click on the icon for more."
-msgstr ""
-
-#: admin/settings-fields.php:185
-msgid ""
-"Set the padding of the Ticker label from here. Click on the icon for more."
-msgstr ""
-
-#: admin/settings-fields.php:209
-msgid "Solid"
-msgstr ""
-
-#: admin/settings-fields.php:210
-msgid "Dotted"
-msgstr ""
-
-#: admin/settings-fields.php:211
-msgid "Dashed"
-msgstr ""
-
-#: admin/settings-fields.php:212
-msgid "Double"
-msgstr ""
-
-#: admin/settings-fields.php:221
-msgid "Choose the border type of the marquee posts ticker from here."
-msgstr ""
-
-#: admin/settings-fields.php:230
-msgid "Set the label border width from here."
-msgstr ""
-
-#: admin/settings-fields.php:239
-msgid "Set the border radius from here."
-msgstr ""
-
-#: admin/settings-fields.php:254
-msgid ""
-"Set the font size of Posts Ticker text or link from here. You can use px/em/"
-"%."
-msgstr ""
-
-#: admin/settings-fields.php:263
-msgid ""
-"Set the posts ticker content area margin from here. Click on the icon for "
-"more."
-msgstr ""
-
-#: admin/settings-fields.php:272
-msgid ""
-"Set the posts ticker content area padding from here. Click on the icon for "
-"more."
-msgstr ""
-
-#: admin/settings-fields.php:293
-msgid ""
-"Set the left right padding of a post a link from here. Click on the icon for "
-"more."
-msgstr ""
-
-#: admin/settings-fields.php:304
-msgid "Left to Right"
-msgstr ""
-
-#: admin/settings-fields.php:305
-msgid "Right to Left"
-msgstr ""
-
-#: admin/settings-fields.php:314
-msgid ""
-"Select the direction of the posts ticker. It may be Left to Right or Right "
-"to Left."
-msgstr ""
-
-#: admin/settings-fields.php:325
-msgid "Enable"
-msgstr ""
-
-#: admin/settings-fields.php:326
-msgid "Disable"
-msgstr ""
-
-#: admin/settings-fields.php:335
-msgid ""
-"Should the marquee be duplicated to show an effect of continuous flow. "
-"Configure the continuous flow of Posts Ticker from here."
-msgstr ""
-
-#: admin/settings-fields.php:356
-msgid ""
-"Choose whether to pause marquee scroll on mouse hover, defaults to 'no', set "
-"to 'yes' to pause scroll on mouse hover."
-msgstr ""
-
-#: admin/settings-fields.php:365
-msgid ""
-"Duration in milliseconds in which you want your element to travel. Default: "
-"5000. Higher number indicates high speed and lower number indicates low "
-"speed."
-msgstr ""
-
-#: admin/settings-fields.php:374
-msgid ""
-"Speed will override duration. Speed allows you to set a relatively constant "
-"marquee speed regardless of the width of the containing element. Speed is "
-"measured in pixels per second. Higher number indicates high speed and lower "
-"number indicates low speed."
-msgstr ""
-
-#: admin/settings-fields.php:395
-msgid ""
-"The marquee will be visible from the start if set to true, defaults to false."
-msgstr ""
-
-#: admin/settings-fields.php:404
-msgid ""
-"Time in milliseconds before the marquee starts animating. Default: 100. "
-"Higher number indicates high speed and lower number indicates low speed."
-msgstr ""
-
-#: admin/settings-fields.php:425
-msgid "You can control ticker links from here."
-msgstr ""
-
-#: admin/settings-fields.php:436
-msgid "Same Window (_self)"
-msgstr ""
-
-#: admin/settings-fields.php:437
-msgid "New Window (_blank)"
-msgstr ""
-
-#: admin/settings-fields.php:446
-msgid "Select the target for the links, can be _self or _blank."
-msgstr ""
-
-#: admin/settings-fields.php:467
-msgid ""
-"Enabling this setting will add an attribute called 'nofollow' to the all "
-"post links. This tells search engines to not follow this link."
-msgstr ""
-
-#: admin/settings-fields.php:488
-msgid "Select the position of the post ticker info. It may be Left or Right."
-msgstr ""
-
-#: admin/settings-fields.php:500
-msgid "Post Published Date"
-msgstr ""
-
-#: admin/settings-fields.php:501
-msgid "Post Modified Date"
-msgstr ""
-
-#: admin/settings-fields.php:502
-msgid "Post Original Author"
-msgstr ""
-
-#: admin/settings-fields.php:503
-msgid "Post Modified Author"
-msgstr ""
-
-#: admin/settings-fields.php:504
-msgid "Post Excerpt"
-msgstr ""
-
-#: admin/settings-fields.php:513
-msgid ""
-"Set the visibility of post excerpt to show the excerpt for each post in "
-"Posts Ticker."
-msgstr ""
-
-#: admin/settings-fields.php:522
-msgid "Set the font size of Posts Ticker label from here. You can use px/em/%."
-msgstr ""
-
-#: admin/settings-fields.php:539
-msgid "Show Nothing"
-msgstr ""
-
-#: admin/settings-fields.php:540
-msgid "Show a Message"
-msgstr ""
-
-#: admin/settings-fields.php:549
-msgid "Set what you want to do when there are no posts available to show."
-msgstr ""
-
-#: admin/settings-fields.php:556 public/render.php:68
-msgid "There are no matching posts to show"
-msgstr ""
-
-#: admin/settings-fields.php:559 admin/settings-page.php:160
-msgid "Set the text to display if no matching posts are found."
-msgstr ""
-
-#: admin/settings-fields.php:566
-#, php-format
-msgid "Do not add %s tag. This tag is not required, as it is already added."
-msgstr ""
-
-#: admin/settings-fields.php:573
-msgid "Yes, I want to delete all plugin data at the time of uninstallation."
-msgstr ""
-
-#: admin/settings-loader.php:15
-msgid "Number of Posts to Show:"
-msgstr ""
-
-#: admin/settings-loader.php:16
-msgid "Select Post Type:"
-msgstr ""
-
-#: admin/settings-loader.php:17
-msgid "Orderby Query Method:"
-msgstr ""
-
-#: admin/settings-loader.php:18
-msgid "Post Display Order:"
-msgstr ""
-
-#: admin/settings-loader.php:19
-msgid "Select Post Categories:"
-msgstr ""
-
-#: admin/settings-loader.php:22
-msgid "Show Ticker Label:"
-msgstr ""
-
-#: admin/settings-loader.php:23
-msgid "Ticker Label Position:"
-msgstr ""
-
-#: admin/settings-loader.php:24
-msgid "Ticker Label Text:"
-msgstr ""
-
-#: admin/settings-loader.php:25
-msgid "Ticker Label Font Size:"
-msgstr ""
-
-#: admin/settings-loader.php:26
-msgid "Ticker Label Margin:"
-msgstr ""
-
-#: admin/settings-loader.php:27
-msgid "Ticker Label Padding:"
-msgstr ""
-
-#: admin/settings-loader.php:28
-msgid "Label Text Colour:"
-msgstr ""
-
-#: admin/settings-loader.php:29
-msgid "Label Background Colour:"
-msgstr ""
-
-#: admin/settings-loader.php:32
-msgid "Ticker Border Style:"
-msgstr ""
-
-#: admin/settings-loader.php:33
-msgid "Ticker Border Width:"
-msgstr ""
-
-#: admin/settings-loader.php:34
-msgid "Ticker Border Radius:"
-msgstr ""
-
-#: admin/settings-loader.php:35
-msgid "Ticker Border Colour:"
-msgstr ""
-
-#: admin/settings-loader.php:36
-msgid "Content Font Size:"
-msgstr ""
-
-#: admin/settings-loader.php:37
-msgid "Content Area Margin:"
-msgstr ""
-
-#: admin/settings-loader.php:38
-msgid "Content Area Padding:"
-msgstr ""
-
-#: admin/settings-loader.php:39
-msgid "Content Link Colour:"
-msgstr ""
-
-#: admin/settings-loader.php:40
-msgid "Content BG Colour:"
-msgstr ""
-
-#: admin/settings-loader.php:41
-msgid "Single Content Padding:"
-msgstr ""
-
-#: admin/settings-loader.php:44
-msgid "Ticker Animate Direction:"
-msgstr ""
-
-#: admin/settings-loader.php:45
-msgid "Ticker Continuous Flow:"
-msgstr ""
-
-#: admin/settings-loader.php:46
-msgid "Pause Ticker on Hover:"
-msgstr ""
-
-#: admin/settings-loader.php:47
-msgid "Ticker Animate Duration:"
-msgstr ""
-
-#: admin/settings-loader.php:48
-msgid "Ticker Animate Speed:"
-msgstr ""
-
-#: admin/settings-loader.php:49
-msgid "Ticker Start Visibility:"
-msgstr ""
-
-#: admin/settings-loader.php:50
-msgid "Ticker Delay Before Start:"
-msgstr ""
-
-#: admin/settings-loader.php:53
-msgid "Enable Ticker Hyperlink:"
-msgstr ""
-
-#: admin/settings-loader.php:54
-msgid "Ticker Link Target:"
-msgstr ""
-
-#: admin/settings-loader.php:55
-msgid "Add \"nofollow\" to Link:"
-msgstr ""
-
-#: admin/settings-loader.php:56
-msgid "Show Post Info on Ticker:"
-msgstr ""
-
-#: admin/settings-loader.php:57
-msgid "Post Info Position:"
-msgstr ""
-
-#: admin/settings-loader.php:58
-msgid "Post Info Separator:"
-msgstr ""
-
-#: admin/settings-loader.php:59
-msgid "Ticker Post Info Colour:"
-msgstr ""
-
-#: admin/settings-loader.php:60
-msgid "Ticker No Content Action:"
-msgstr ""
-
-#: admin/settings-loader.php:61
-msgid "Ticker No Content Text:"
-msgstr ""
-
-#: admin/settings-loader.php:62
-msgid "Custom CSS Code:"
-msgstr ""
-
-#: admin/settings-loader.php:63
-msgid "Delete Plugin Data?"
-msgstr ""
-
-#: admin/settings-page.php:16
-msgid ""
-"Simple Posts Ticker is a small tool that shows your most recent posts in a "
-"marquee style."
-msgstr ""
-
-#: admin/settings-page.php:18
-msgid "Please rate 5 stars if you like Simple Posts Ticker"
-msgstr ""
-
-#: admin/settings-page.php:18
-msgid "Rate 5 stars"
-msgstr ""
-
-#: admin/settings-page.php:19
-msgid "Tweet about Simple Posts Ticker"
-msgstr ""
-
-#: admin/settings-page.php:23
-msgid "Post Type"
-msgstr ""
-
-#: admin/settings-page.php:24
-msgid "Label"
-msgstr ""
-
-#: admin/settings-page.php:26
-msgid "Styles"
-msgstr ""
-
-#: admin/settings-page.php:27
-msgid "Others"
-msgstr ""
-
-#: admin/settings-page.php:28
+#: templates/settings.php:21
 msgid "Shortcode"
 msgstr ""
 
-#: admin/settings-page.php:29
+#: templates/settings.php:25
 msgid "Tools"
 msgstr ""
 
-#: admin/settings-page.php:49
-msgid "Post Type Options"
+#: templates/settings.php:44
+msgid "Settings sections"
 msgstr ""
 
-#: admin/settings-page.php:55 admin/settings-page.php:67
-#: admin/settings-page.php:79 admin/settings-page.php:91
-#: admin/settings-page.php:103 admin/settings-page.php:259
-msgid "Save Settings"
+#: templates/settings.php:62
+msgid "Preview"
 msgstr ""
 
-#: admin/settings-page.php:61
-msgid "Label Options"
+#: templates/settings.php:63
+msgid "Updates as you change settings. Your theme can change fonts and colors."
 msgstr ""
 
-#: admin/settings-page.php:73
-msgid "Configure Ticker"
+#: templates/settings.php:64
+msgid "Replay"
 msgstr ""
 
-#: admin/settings-page.php:85
-msgid "Customize Styles"
+#: templates/settings.php:94
+msgid "Save Changes"
 msgstr ""
 
-#: admin/settings-page.php:97
-msgid "Miscellaneous Options"
+#: templates/settings.php:101
+msgid "Add the ticker to your site"
 msgstr ""
 
-#: admin/settings-page.php:109
-msgid "Shortcode Info"
+#: templates/settings.php:102
+msgid "The shortcode uses the settings on this screen. Put it in a Shortcode block, a widget or a page builder."
 msgstr ""
 
-#: admin/settings-page.php:113
-msgid ""
-"You can show posts ticker anywhere by simply using the shortcode <code>[spt-"
-"posts-ticker]</code>. To enter the shortcode directly into templates using "
-"PHP, enter <code>echo do_shortcode(&#39;[spt-posts-ticker]&#39;);</code>"
+#: templates/settings.php:106
+msgid "In content and widgets"
 msgstr ""
 
-#: admin/settings-page.php:114
-msgid "Use the options/attributes below to override the original settings."
+#: templates/settings.php:108
+#: templates/settings.php:113
+#: templates/settings.php:118
+#: templates/settings.php:193
+msgid "Copy"
 msgstr ""
 
-#: admin/settings-page.php:117
+#: templates/settings.php:111
+msgid "In a theme file"
+msgstr ""
+
+#: templates/settings.php:116
+msgid "With its own settings"
+msgstr ""
+
+#: templates/settings.php:125
 msgid "Attributes"
 msgstr ""
 
-#: admin/settings-page.php:118
-msgid "Description"
+#: templates/settings.php:126
+msgid "Each attribute replaces one setting for that ticker only. Leave out the ones you do not need."
 msgstr ""
 
-#: admin/settings-page.php:121
-msgid ""
-"Number of posts to display, defaults to showing 5 most recent posts, use "
-"\"-1\" for all matching posts."
+#: templates/settings.php:149
+msgid "Export settings"
 msgstr ""
 
-#: admin/settings-page.php:122
-msgid ""
-"Choose the type of post to display, default to \"post\" for normal posts or "
-"select a custom post type by its slug."
+#: templates/settings.php:150
+msgid "Download the saved settings as a .json file, as a backup or for another site."
 msgstr ""
 
-#: admin/settings-page.php:123
-msgid ""
-"Choose the orderby method to display, default to \"date\" or set \"modified"
-"\" or \"random\"."
-msgstr ""
-
-#: admin/settings-page.php:124
-msgid "Set the post display order, default to \"DESC\" or set \"ASC\"."
-msgstr ""
-
-#: admin/settings-page.php:125
-msgid ""
-"Choose the id of a category to limit the posts, use a comma to separate "
-"multiple categories, use \"0\" for all categories (default)."
-msgstr ""
-
-#: admin/settings-page.php:126
-msgid ""
-"Choose the name of a category to limit the posts, use a comma to separate "
-"multiple categories, defaults to none."
-msgstr ""
-
-#: admin/settings-page.php:127
-msgid "Choose yes ot no to show/hide a label for the posts ticker."
-msgstr ""
-
-#: admin/settings-page.php:128
-msgid "If a label is shown, set what text to use."
-msgstr ""
-
-#: admin/settings-page.php:129 admin/settings-page.php:130
-msgid "If a label is shown, choose the font size of the text."
-msgstr ""
-
-#: admin/settings-page.php:131
-msgid "If a label is shown, set the label margin for the label area."
-msgstr ""
-
-#: admin/settings-page.php:132
-msgid "If a label is shown, set the label padding for the label area."
-msgstr ""
-
-#: admin/settings-page.php:133
-msgid "If a label is shown, choose what colour is the ticker label text."
-msgstr ""
-
-#: admin/settings-page.php:134
-msgid "If a label is shown, choose what colour is the background."
-msgstr ""
-
-#: admin/settings-page.php:135
-msgid ""
-"Choose the border type if you want to show a border. It can be \"none\" or "
-"\"solid\" or \"dotted\" or \"dashed\" or \"double\"."
-msgstr ""
-
-#: admin/settings-page.php:136
-msgid "If a label border is shown, choose the border width."
-msgstr ""
-
-#: admin/settings-page.php:137
-msgid "If a label border is shown, choose the border radius"
-msgstr ""
-
-#: admin/settings-page.php:138
-msgid "If a label border is shown, choose the border colour."
-msgstr ""
-
-#: admin/settings-page.php:139
-msgid "Choose the font size of the ticker content text."
-msgstr ""
-
-#: admin/settings-page.php:140
-msgid "Set the margin for the ticker content text."
-msgstr ""
-
-#: admin/settings-page.php:141
-msgid "Set the padding for the ticker content text."
-msgstr ""
-
-#: admin/settings-page.php:142
-msgid "Choose what colour is the ticker content text."
-msgstr ""
-
-#: admin/settings-page.php:143
-msgid "Choose what colour is the background of the ticker content text."
-msgstr ""
-
-#: admin/settings-page.php:144
-msgid "Set the padding for the ticker content links."
-msgstr ""
-
-#: admin/settings-page.php:145
-msgid "Set the ticker direction from here. It can be \"left\" or \"right\"."
-msgstr ""
-
-#: admin/settings-page.php:146
-msgid ""
-"Set the ticker continuous flow from here. It can be \"true\" or \"false\"."
-msgstr ""
-
-#: admin/settings-page.php:147
-msgid ""
-"control the ticker mouse hover pause from here. It can be \"true\" or \"false"
-"\"."
-msgstr ""
-
-#: admin/settings-page.php:148
-msgid ""
-"Duration in milliseconds in which you want your element to travel. Default: "
-"5000."
-msgstr ""
-
-#: admin/settings-page.php:149
-msgid ""
-"Speed will override duration. Speed allows you to set a relatively constant "
-"marquee speed regardless of the width of the containing element. Speed is "
-"measured in pixels per second."
-msgstr ""
-
-#: admin/settings-page.php:150
-msgid ""
-"The marquee will be visible from the start if set to true, defaults to false."
-"$ticker_visible"
-msgstr ""
-
-#: admin/settings-page.php:151
-msgid "Time in milliseconds before the marquee starts animating. Default: 100."
-msgstr ""
-
-#: admin/settings-page.php:152
-msgid ""
-"Set the visibility of the hyperlinks. It can be \"no\", but defaults to \"yes"
-"\"."
-msgstr ""
-
-#: admin/settings-page.php:153
-msgid "Choose the target for the links, can be \"_self\" or \"_blank\"."
-msgstr ""
-
-#: admin/settings-page.php:154
-msgid "Choose the rel for the links, default to \"no\" but can be \"yes\"."
-msgstr ""
-
-#: admin/settings-page.php:155
-msgid ""
-"Choose which post info you want to show after post link. It can be \"none\" "
-"or \"pub_date\" or \"mod_date\" or \"pub_author\" or \"mod_author\" or "
-"\"excerpt\"."
-msgstr ""
-
-#: admin/settings-page.php:156
-msgid ""
-"Set the position of the post ticker info. It can be \"left\", but defaults "
-"to \"right\"."
-msgstr ""
-
-#: admin/settings-page.php:157
-msgid "If the post info is shown, choose the colour of the post info."
-msgstr ""
-
-#: admin/settings-page.php:158
-msgid "If the post info is shown, choose the seperator between link and info."
-msgstr ""
-
-#: admin/settings-page.php:159
-msgid "Set the text display action if no matching posts are found."
-msgstr ""
-
-#: admin/settings-page.php:161
-msgid "If the post info is shown, choose the before content of post info."
-msgstr ""
-
-#: admin/settings-page.php:162
-msgid "If the post info is shown, choose the after content of post info."
-msgstr ""
-
-#: admin/settings-page.php:163
-msgid "Set the custom CSS class name for each ticker."
-msgstr ""
-
-#: admin/settings-page.php:178
-msgid "Plugin Tools"
-msgstr ""
-
-#: admin/settings-page.php:183 admin/settings-page.php:189
+#: templates/settings.php:155
 msgid "Export Settings"
 msgstr ""
 
-#: admin/settings-page.php:184
-msgid ""
-"Export the plugin settings for this site as a .json file. This allows you to "
-"easily import the configuration into another site."
+#: templates/settings.php:161
+msgid "Import settings"
 msgstr ""
 
-#: admin/settings-page.php:194 admin/settings-page.php:201
+#: templates/settings.php:162
+msgid "Replace the settings with those of an exported .json file."
+msgstr ""
+
+#: templates/settings.php:167
+msgid "Settings file (.json)"
+msgstr ""
+
+#: templates/settings.php:169
 msgid "Import Settings"
 msgstr ""
 
-#: admin/settings-page.php:195
-msgid ""
-"Import the plugin settings from a .json file. This file can be obtained by "
-"exporting the settings on another site using the form above."
+#: templates/settings.php:175
+msgid "Reset settings"
 msgstr ""
 
-#: admin/settings-page.php:206 admin/settings-page.php:212
+#: templates/settings.php:176
+msgid "Go back to the default settings. This cannot be undone; export them first if you may need them. Your Tickers are kept."
+msgstr ""
+
+#: templates/settings.php:178
+msgid "Reset all settings to the defaults?"
+msgstr ""
+
+#: templates/settings.php:181
 msgid "Reset Settings"
 msgstr ""
 
-#: admin/settings-page.php:207
-msgid "WARNING:"
+#: templates/settings.php:187
+msgid "Help and support"
 msgstr ""
 
-#: admin/settings-page.php:207
-msgid ""
-"Resetting will delete all custom options to the default settings of the "
-"plugin in your database."
+#: templates/settings.php:189
+msgid "Use the ticker"
 msgstr ""
 
-#: admin/settings-page.php:232
-msgid "Custom"
+#: templates/settings.php:190
+msgid "Copy this shortcode into a page, post or widget."
 msgstr ""
 
-#: admin/settings-page.php:234 admin/settings-page.php:236
-msgid "Buy me a coffee!"
+#: templates/settings.php:197
+msgid "Help"
 msgstr ""
 
-#: admin/settings-page.php:237
-#, php-format
-msgid ""
-"Thank you for using %s. If you found the plugin useful buy me a coffee! Your "
-"donation will motivate and make me happy for all the efforts. You can donate "
-"via PayPal."
+#: templates/settings.php:199
+msgid "Quick start"
 msgstr ""
 
-#: admin/settings-page.php:241
-msgid "Please wait..."
+#: templates/settings.php:200
+msgid "Show your own messages"
 msgstr ""
 
-#: admin/settings-page.php:245
-msgid "Settings Saved Successfully!"
+#: templates/settings.php:201
+msgid "FAQ"
 msgstr ""
 
-#: admin/settings-page.php:253
-msgid "Saving..."
+#: templates/settings.php:202
+msgid "Troubleshooting"
 msgstr ""
 
-#: admin/settings-page.php:269
-msgid "My Other Plugins!"
+#: templates/settings.php:206
+msgid "Support the plugin"
 msgstr ""
 
-#: admin/settings-page.php:275
-msgid ""
-"Display last update date and time on frontend with 'dateModified' Schema "
-"Markup."
+#: templates/settings.php:207
+msgid "A review helps others find it. A coffee keeps it going."
 msgstr ""
 
-#: admin/settings-page.php:283
-msgid ""
-"Ultimate Facebook Comment Solution with instant email notification for any "
-"WordPress Website."
+#: templates/settings.php:209
+msgid "Rate 5 stars"
 msgstr ""
 
-#: admin/settings-page.php:291
-msgid ""
-"Add any page extension like .html, .php, .aspx, .htm, .asp, .shtml only to "
-"pages."
+#: templates/settings.php:210
+msgid "Buy me a coffee"
 msgstr ""
 
-#: admin/settings-page.php:299
-msgid ""
-"Add custom code and remove the unwanted meta tags, links from the source "
-"code and many more."
-msgstr ""
-
-#: admin/settings-page.php:307
-msgid "Automatically republish you old evergreen content to grab better SEO."
-msgstr ""
-
-#: admin/tools.php:51
-msgid ""
-"<strong>Settings import failed:</strong> Please upload a valid .json file to "
-"import settings in this website."
-msgstr ""
-
-#: admin/tools.php:55
-msgid ""
-"<strong>Settings import failed:</strong> Please upload a file to import."
-msgstr ""
-
-#: admin/tools.php:62
-msgid "Success! Plugin Settings has been imported successfully."
-msgstr ""
-
-#: admin/tools.php:92
-msgid "Success! Plugin Settings reset successfully."
-msgstr ""
-
-#: simple-posts-ticker.php:80
-#, php-format
-msgid ""
-"Thanks for installing %1$s v%2$s plugin. Click <a href=\"%3$s\">here</a> to "
-"configure plugin settings."
-msgstr ""
-
-#: simple-posts-ticker.php:159
-msgid "Settings"
-msgstr ""
-
-#: simple-posts-ticker.php:168
-msgid "Support"
-msgstr ""
-
-#: simple-posts-ticker.php:169
-msgid "Donate"
-msgstr ""
-
-#. Plugin URI of the plugin/theme
-msgid "https://wordpress.org/plugins/simple-posts-ticker/"
-msgstr ""
-
-#. Description of the plugin/theme
-msgid ""
-"The Simple Posts Ticker plugin is a small tool that shows your most recent "
-"posts in a marquee style."
-msgstr ""
-
-#. Author of the plugin/theme
-msgid "Sayan Datta"
-msgstr ""
-
-#. Author URI of the plugin/theme
-msgid "https://about.me/iamsayan"
+#: templates/settings.php:214
+msgid "My other plugins"
 msgstr ""

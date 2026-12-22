@@ -1,0 +1,20 @@
+{
+    "name": "iamsayan/simple-posts-ticker-tools",
+    "description": "Development tools (phpcs, phpcbf, PHPStan). Kept apart from the plugin's committed vendor/ folder so they are never shipped.",
+    "type": "project",
+    "license": "GPL-3.0",
+    "require": {
+        "phpcompatibility/phpcompatibility-wp": "^2.1",
+        "phpstan/extension-installer": "^1.4",
+        "phpstan/phpstan": "^2.1",
+        "szepeviktor/phpstan-wordpress": "^2.0",
+        "wp-coding-standards/wpcs": "^3.1"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "phpstan/extension-installer": true
+        },
+        "sort-packages": true
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "name": "iamsayan/simple-posts-ticker",
+    "description": "Shows your latest posts, or your own messages, in a scrolling news ticker for WordPress.",
+    "type": "wordpress-plugin",
+    "license": "GPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "Sayan Datta",
+            "homepage": "https://www.sayandatta.co.in",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "SimplePostsTicker\\": "inc/"
+        },
+        "files": [
+            "functions.php"
+        ]
+    },
+    "scripts": {
+        "tools": "@composer install --working-dir=tools",
+        "lint": "tools/vendor/bin/phpcs",
+        "fix": "tools/phpcbf.sh",
+        "analyze": "tools/vendor/bin/phpstan analyse --memory-limit=1G",
+        "pot": "wp i18n make-pot . languages/simple-posts-ticker.pot --exclude=vendor,tools,node_modules,docs,dist"
+    },
+    "scripts-descriptions": {
+        "tools": "Install phpcs, phpcbf, PHPStan and the WordPress coding standards into tools/vendor (not shipped).",
+        "lint": "Check the PHP files with phpcs.",
+        "fix": "Fix what phpcbf can.",
+        "analyze": "Find bugs with PHPStan.",
+        "pot": "Regenerate the translation template (needs WP-CLI)."
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "platform-check": false
+    }
+}

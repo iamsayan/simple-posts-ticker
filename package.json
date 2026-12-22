@@ -1,0 +1,14 @@
+{
+	"name": "simple-posts-ticker",
+	"version": "2.0.0",
+	"private": true,
+	"description": "Shows your latest posts in a scrolling news ticker.",
+	"author": "Sayan Datta",
+	"license": "GPL-3.0",
+	"scripts": {
+		"build": "esbuild assets/css/admin.css assets/css/ticker.css assets/js/admin.js assets/js/ticker.js --minify --target=es2018 --outdir=assets --outbase=assets --out-extension:.js=.min.js --out-extension:.css=.min.css"
+	},
+	"devDependencies": {
+		"esbuild": "^0.28.2"
+	}
+}

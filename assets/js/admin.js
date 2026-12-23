@@ -286,6 +286,25 @@
 		} );
 	} );
 
+	// The donation link follows the amount. Browsers may restore an earlier choice.
+	const amount = document.getElementById( 'spt-coffee-amount' );
+	const coffee = document.querySelector( '.spt-coffee__button' );
+	const updateCoffee = () => {
+		coffee.href = coffee.dataset.link + amount.value;
+	};
+	amount.addEventListener( 'change', updateCoffee );
+	updateCoffee();
+
+	// The sidebar is sticky. When it is taller than the window, let it scroll
+	// until its end is in view, and keep it there.
+	const sidebar = document.querySelector( '.spt-sidebar' );
+	const placeSidebar = () => {
+		const top = Math.min( 138, window.innerHeight - sidebar.offsetHeight );
+		sidebar.style.setProperty( '--spt-sidebar-top', top + 'px' );
+	};
+	new ResizeObserver( placeSidebar ).observe( sidebar );
+	window.addEventListener( 'resize', placeSidebar );
+
 	updateConditions();
 	openTab( window.location.hash.slice( 1 ) || storedTab() );
 } )( window.jQuery );

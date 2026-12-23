@@ -4,6 +4,16 @@
 > **In short:** the changes in each version. Updating from 1.x? Read
 > [Update to 2.0](update-to-2.md) first.
 
+## 2.0.1
+
+Not released yet.
+
+### Improvements
+
+- The sidebar of the settings screen stays in view while you scroll.
+- New buttons in the sidebar to rate the plugin or share it on X and Facebook.
+- The donation box on the settings screen lets you choose an amount.
+
 ## 2.0.0
 
 December 22, 2026.

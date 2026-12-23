@@ -100,6 +100,12 @@ tickers on a page, both directions, a narrow screen, and the settings screen.
 
 Docs follow [docs/WRITING.md](docs/WRITING.md).
 
+## Images on wordpress.org
+
+`.wordpress-org/` holds the banners, icons and screenshots. The SVN `assets/` folder is made identical to it, so **a file removed there is deleted on wordpress.org**. Keep the captions under `== Screenshots ==` in `readme.txt` in the same order.
+
+`.github/workflows/assets.yml` publishes the images and `readme.txt` without a release when an image changes on `master`, or by hand (**Actions → Update images on WordPress.org → Run workflow**). It stops when other shipped files differ from the released version; the images then go out with the next release.
+
 ## Release
 
 1. Set the version in `simple-posts-ticker.php` (header and

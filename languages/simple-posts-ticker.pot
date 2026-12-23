@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-22T16:52:19+00:00\n"
+"POT-Creation-Date: 2026-12-23T04:38:25+00:00\n"
 "Project-Id-Version: Simple Posts Ticker 2.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simple-posts-ticker\n"
 "X-Domain: simple-posts-ticker\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: simple-posts-ticker.php:3
 #: inc/Admin/SettingsPage.php:53
-#: templates/settings.php:52
+#: templates/settings.php:56
 msgid "Simple Posts Ticker"
 msgstr ""
 
@@ -691,7 +691,6 @@ msgid "You have used Simple Posts Ticker for more than a week. Could you review 
 msgstr ""
 
 #: inc/Admin/Notices.php:105
-#: templates/settings.php:209
 msgid "Write a review"
 msgstr ""
 
@@ -726,12 +725,13 @@ msgid "Settings"
 msgstr ""
 
 #: inc/Admin/PluginLinks.php:55
-#: templates/settings.php:40
+#: templates/settings.php:44
+#: templates/settings.php:198
 msgid "Documentation"
 msgstr ""
 
 #: inc/Admin/PluginLinks.php:56
-#: templates/settings.php:41
+#: templates/settings.php:45
 msgid "Support"
 msgstr ""
 
@@ -858,149 +858,176 @@ msgstr ""
 msgid "Tools"
 msgstr ""
 
-#: templates/settings.php:44
-msgid "Settings sections"
+#: templates/settings.php:42
+msgid "Copy the shortcode"
 msgstr ""
 
-#: templates/settings.php:62
-msgid "Preview"
-msgstr ""
-
-#: templates/settings.php:63
-msgid "Updates as you change settings. Your theme can change fonts and colors."
-msgstr ""
-
-#: templates/settings.php:64
-msgid "Replay"
-msgstr ""
-
-#: templates/settings.php:94
-msgid "Save Changes"
-msgstr ""
-
-#: templates/settings.php:101
-msgid "Add the ticker to your site"
-msgstr ""
-
-#: templates/settings.php:102
-msgid "The shortcode uses the settings on this screen. Put it in a Shortcode block, a widget or a page builder."
-msgstr ""
-
-#: templates/settings.php:106
-msgid "In content and widgets"
-msgstr ""
-
-#: templates/settings.php:108
-#: templates/settings.php:113
-#: templates/settings.php:118
-#: templates/settings.php:193
+#: templates/settings.php:42
+#: templates/settings.php:117
+#: templates/settings.php:122
+#: templates/settings.php:127
 msgid "Copy"
 msgstr ""
 
+#: templates/settings.php:48
+msgid "Settings sections"
+msgstr ""
+
+#: templates/settings.php:66
+msgid "Preview"
+msgstr ""
+
+#: templates/settings.php:67
+msgid "Updates as you change settings. Your theme can change fonts and colors."
+msgstr ""
+
+#: templates/settings.php:68
+msgid "Replay"
+msgstr ""
+
+#. translators: %s: keyboard shortcut, Ctrl+S or ⌘S.
+#: templates/settings.php:100
+#, php-format
+msgid "Press %s to save"
+msgstr ""
+
+#: templates/settings.php:103
+msgid "Save Changes"
+msgstr ""
+
+#: templates/settings.php:110
+msgid "Add the ticker to your site"
+msgstr ""
+
 #: templates/settings.php:111
+msgid "The shortcode uses the settings on this screen. Put it in a Shortcode block, a widget or a page builder."
+msgstr ""
+
+#: templates/settings.php:115
+msgid "In content and widgets"
+msgstr ""
+
+#: templates/settings.php:120
 msgid "In a theme file"
 msgstr ""
 
-#: templates/settings.php:116
+#: templates/settings.php:125
 msgid "With its own settings"
 msgstr ""
 
-#: templates/settings.php:125
+#: templates/settings.php:134
 msgid "Attributes"
 msgstr ""
 
-#: templates/settings.php:126
+#: templates/settings.php:135
 msgid "Each attribute replaces one setting for that ticker only. Leave out the ones you do not need."
 msgstr ""
 
-#: templates/settings.php:149
+#: templates/settings.php:158
 msgid "Export settings"
 msgstr ""
 
-#: templates/settings.php:150
+#: templates/settings.php:159
 msgid "Download the saved settings as a .json file, as a backup or for another site."
 msgstr ""
 
-#: templates/settings.php:155
+#: templates/settings.php:164
 msgid "Export Settings"
 msgstr ""
 
-#: templates/settings.php:161
+#: templates/settings.php:170
 msgid "Import settings"
 msgstr ""
 
-#: templates/settings.php:162
+#: templates/settings.php:171
 msgid "Replace the settings with those of an exported .json file."
 msgstr ""
 
-#: templates/settings.php:167
+#: templates/settings.php:176
 msgid "Settings file (.json)"
 msgstr ""
 
-#: templates/settings.php:169
+#: templates/settings.php:178
 msgid "Import Settings"
 msgstr ""
 
-#: templates/settings.php:175
+#: templates/settings.php:184
 msgid "Reset settings"
 msgstr ""
 
-#: templates/settings.php:176
+#: templates/settings.php:185
 msgid "Go back to the default settings. This cannot be undone; export them first if you may need them. Your Tickers are kept."
 msgstr ""
 
-#: templates/settings.php:178
+#: templates/settings.php:187
 msgid "Reset all settings to the defaults?"
 msgstr ""
 
-#: templates/settings.php:181
+#: templates/settings.php:190
 msgid "Reset Settings"
 msgstr ""
 
-#: templates/settings.php:187
+#: templates/settings.php:196
 msgid "Help and support"
 msgstr ""
 
-#: templates/settings.php:189
-msgid "Use the ticker"
-msgstr ""
-
-#: templates/settings.php:190
-msgid "Copy this shortcode into a page, post or widget."
-msgstr ""
-
-#: templates/settings.php:197
-msgid "Help"
-msgstr ""
-
 #: templates/settings.php:199
-msgid "Quick start"
-msgstr ""
-
-#: templates/settings.php:200
-msgid "Show your own messages"
+msgid "Every feature and setting, explained step by step."
 msgstr ""
 
 #: templates/settings.php:201
-msgid "FAQ"
+msgid "Quick start"
 msgstr ""
 
 #: templates/settings.php:202
+msgid "Settings reference"
+msgstr ""
+
+#: templates/settings.php:203
+msgid "FAQ"
+msgstr ""
+
+#: templates/settings.php:204
 msgid "Troubleshooting"
 msgstr ""
 
-#: templates/settings.php:206
-msgid "Support the plugin"
+#: templates/settings.php:208
+#: templates/settings.php:218
+msgid "Buy me a coffee!"
 msgstr ""
 
-#: templates/settings.php:207
-msgid "A review helps others find it. A coffee keeps it going."
+#: templates/settings.php:209
+msgid "This plugin is free. If it is useful to you, a donation supports its development. You can donate via PayPal."
 msgstr ""
 
-#: templates/settings.php:210
-msgid "Buy me a coffee"
+#: templates/settings.php:211
+msgid "Amount"
 msgstr ""
 
-#: templates/settings.php:214
-msgid "My other plugins"
+#: templates/settings.php:216
+msgid "Custom"
+msgstr ""
+
+#: templates/settings.php:222
+msgid "Spread the word"
+msgstr ""
+
+#: templates/settings.php:223
+msgid "A review or a share helps others find the plugin."
+msgstr ""
+
+#: templates/settings.php:225
+msgid "Rate 5 stars"
+msgstr ""
+
+#: templates/settings.php:226
+msgid "Share on X"
+msgstr ""
+
+#: templates/settings.php:227
+msgid "Share on Facebook"
+msgstr ""
+
+#: templates/settings.php:231
+msgid "More plugins by the author"
 msgstr ""

@@ -7,8 +7,11 @@ Release Date: Unreleased
 **Improvements**
 
 * Improved: The sidebar of the settings screen stays in view while you scroll.
+* Improved: The shortcode moved from the sidebar to the header of the settings screen, so you can copy it from any tab.
 * Improved: New buttons in the sidebar to rate the plugin or share it on X and Facebook.
 * Improved: The donation box on the settings screen lets you choose an amount.
+* Improved: The save bar says which keys save the settings: Press Ctrl+S (⌘S on a Mac) to save.
+* Improved: The **Help** box in the sidebar is now called **Documentation** and links to the settings reference.
 
 ## 2.0.0
 Release Date: December 22, 2026

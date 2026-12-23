@@ -37,6 +37,10 @@ $spt_action   = admin_url( 'admin-post.php' );
 				<span class="spt-brand__version"><?php echo esc_html( SPT_PLUGIN_VERSION ); ?></span>
 			</div>
 			<div class="spt-header__links">
+				<div class="spt-header__code">
+					<code>[spt-posts-ticker]</code>
+					<button type="button" class="button-link spt-copy" aria-label="<?php esc_attr_e( 'Copy the shortcode', 'simple-posts-ticker' ); ?>"><?php esc_html_e( 'Copy', 'simple-posts-ticker' ); ?></button>
+				</div>
 				<a href="<?php echo esc_url( Plugin::docs_url() ); ?>" target="_blank" rel="noopener"><span class="dashicons dashicons-book" aria-hidden="true"></span><span class="spt-header__text"><?php esc_html_e( 'Documentation', 'simple-posts-ticker' ); ?></span></a>
 				<a href="https://wordpress.org/support/plugin/simple-posts-ticker/" target="_blank" rel="noopener"><span class="dashicons dashicons-sos" aria-hidden="true"></span><span class="spt-header__text"><?php esc_html_e( 'Support', 'simple-posts-ticker' ); ?></span></a>
 			</div>
@@ -90,7 +94,12 @@ $spt_action   = admin_url( 'admin-post.php' );
 
 					<div class="spt-savebar">
 						<p class="spt-savebar__status" role="status"></p>
-						<span class="spt-savebar__hint" hidden><kbd></kbd></span>
+						<span class="spt-savebar__hint" hidden>
+							<?php
+							/* translators: %s: keyboard shortcut, Ctrl+S or ⌘S. */
+							echo esc_html( sprintf( __( 'Press %s to save', 'simple-posts-ticker' ), 'Ctrl+S' ) );
+							?>
+						</span>
 						<?php submit_button( __( 'Save Changes', 'simple-posts-ticker' ), 'primary', 'spt-save', false ); ?>
 					</div>
 				</form>
@@ -186,18 +195,11 @@ $spt_action   = admin_url( 'admin-post.php' );
 
 			<aside class="spt-sidebar" aria-label="<?php esc_attr_e( 'Help and support', 'simple-posts-ticker' ); ?>">
 				<div class="spt-card">
-					<h2><?php esc_html_e( 'Use the ticker', 'simple-posts-ticker' ); ?></h2>
-					<p><?php esc_html_e( 'Copy this shortcode into a page, post or widget.', 'simple-posts-ticker' ); ?></p>
-					<div class="spt-snippet">
-						<code>[spt-posts-ticker]</code>
-						<button type="button" class="button spt-copy"><?php esc_html_e( 'Copy', 'simple-posts-ticker' ); ?></button>
-					</div>
-				</div>
-				<div class="spt-card">
-					<h2><?php esc_html_e( 'Help', 'simple-posts-ticker' ); ?></h2>
+					<h2><?php esc_html_e( 'Documentation', 'simple-posts-ticker' ); ?></h2>
+					<p><?php esc_html_e( 'Every feature and setting, explained step by step.', 'simple-posts-ticker' ); ?></p>
 					<ul>
 						<li><a href="<?php echo esc_url( Plugin::docs_url( 'getting-started/quick-start.md' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Quick start', 'simple-posts-ticker' ); ?></a></li>
-						<li><a href="<?php echo esc_url( Plugin::docs_url( 'using-the-ticker/own-messages.md' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Show your own messages', 'simple-posts-ticker' ); ?></a></li>
+						<li><a href="<?php echo esc_url( Plugin::docs_url( 'settings/reference.md' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Settings reference', 'simple-posts-ticker' ); ?></a></li>
 						<li><a href="<?php echo esc_url( Plugin::docs_url( 'help/faq.md' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'FAQ', 'simple-posts-ticker' ); ?></a></li>
 						<li><a href="<?php echo esc_url( Plugin::docs_url( 'help/troubleshooting.md' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Troubleshooting', 'simple-posts-ticker' ); ?></a></li>
 					</ul>

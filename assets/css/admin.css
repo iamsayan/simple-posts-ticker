@@ -104,6 +104,32 @@
 	font-size: 16px;
 }
 
+/* The shortcode, to copy from any tab. */
+
+.spt-header__code {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin-inline-end: 8px;
+	padding: 0 8px;
+	background: #f6f7f7;
+	border: 1px solid var(--spt-line);
+	border-radius: var(--spt-corner);
+}
+
+.spt-header__code code {
+	margin: 0;
+	padding: 0;
+	font-size: 12px;
+	white-space: nowrap;
+	background: none;
+}
+
+.spt-header__code .button-link {
+	font-size: 12px;
+	text-decoration: none;
+}
+
 .spt-tabs {
 	display: flex;
 	gap: 4px;
@@ -434,11 +460,9 @@
 	color: var(--spt-danger);
 }
 
-.spt-savebar__hint kbd {
+.spt-savebar__hint {
 	font-size: 12px;
 	color: var(--spt-subtle);
-	background: var(--spt-line-soft);
-	border-radius: 3px;
 }
 
 /* Shortcode tab. */
@@ -565,10 +589,6 @@
 	display: block;
 	padding: 4px 0;
 	text-decoration: none;
-}
-
-.spt-card .spt-snippet {
-	padding: 0;
 }
 
 .spt-coffee {
@@ -712,6 +732,11 @@
 }
 
 @media screen and (max-width: 600px) {
+	/* The Shortcode tab has it too. */
+	.spt-header__code {
+		display: none;
+	}
+
 	/* Icons only; the names stay for screen readers. */
 	.spt-header__links a {
 		position: relative;

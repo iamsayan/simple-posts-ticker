@@ -11,8 +11,11 @@ Not released yet.
 ### Improvements
 
 - The sidebar of the settings screen stays in view while you scroll.
+- The shortcode moved from the sidebar to the header of the settings screen, so you can copy it from any tab.
 - New buttons in the sidebar to rate the plugin or share it on X and Facebook.
 - The donation box on the settings screen lets you choose an amount.
+- The save bar says which keys save the settings: Press Ctrl+S (⌘S on a Mac) to save.
+- The **Help** box in the sidebar is now called **Documentation** and links to the settings reference.
 
 ## 2.0.0
 

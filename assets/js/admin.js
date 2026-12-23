@@ -233,7 +233,9 @@
 
 	const isMac = /Mac|iPhone|iPad/.test( window.navigator.platform );
 	const hint = form.querySelector( '.spt-savebar__hint' );
-	hint.querySelector( 'kbd' ).textContent = isMac ? '⌘S' : 'Ctrl+S';
+	if ( isMac ) {
+		hint.textContent = hint.textContent.replace( 'Ctrl+S', '⌘S' );
+	}
 	hint.hidden = false;
 	document.addEventListener( 'keydown', ( event ) => {
 		if ( ( isMac ? event.metaKey : event.ctrlKey ) && ! event.shiftKey && ! event.altKey && event.key.toLowerCase() === 's' ) {

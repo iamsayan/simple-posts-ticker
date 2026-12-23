@@ -203,11 +203,26 @@ $spt_action   = admin_url( 'admin-post.php' );
 					</ul>
 				</div>
 				<div class="spt-card">
-					<h2><?php esc_html_e( 'Support the plugin', 'simple-posts-ticker' ); ?></h2>
-					<p><?php esc_html_e( 'A review helps others find it. A coffee keeps it going.', 'simple-posts-ticker' ); ?></p>
-					<div class="spt-actions">
-						<a class="button" href="https://wordpress.org/support/plugin/simple-posts-ticker/reviews/#new-post" target="_blank" rel="noopener"><?php esc_html_e( 'Write a review', 'simple-posts-ticker' ); ?></a>
-						<a class="button" href="https://www.paypal.me/iamsayan/" target="_blank" rel="noopener"><?php esc_html_e( 'Buy me a coffee', 'simple-posts-ticker' ); ?></a>
+					<h2><?php esc_html_e( 'Buy me a coffee!', 'simple-posts-ticker' ); ?></h2>
+					<p><?php esc_html_e( 'This plugin is free. If it is useful to you, a donation supports its development. You can donate via PayPal.', 'simple-posts-ticker' ); ?></p>
+					<div class="spt-coffee">
+						<label for="spt-coffee-amount" class="screen-reader-text"><?php esc_html_e( 'Amount', 'simple-posts-ticker' ); ?></label>
+						<select id="spt-coffee-amount">
+							<?php foreach ( range( 5, 15 ) as $spt_amount ) : ?>
+								<option value="<?php echo esc_attr( $spt_amount . 'usd' ); ?>" <?php selected( 10, $spt_amount ); ?>>$<?php echo esc_html( (string) $spt_amount ); ?></option>
+							<?php endforeach; ?>
+							<option value=""><?php esc_html_e( 'Custom', 'simple-posts-ticker' ); ?></option>
+						</select>
+						<a class="button button-primary spt-coffee__button" href="https://www.paypal.me/iamsayan/10usd" data-link="https://www.paypal.me/iamsayan/" target="_blank" rel="noopener"><?php esc_html_e( 'Buy me a coffee!', 'simple-posts-ticker' ); ?></a>
+					</div>
+				</div>
+				<div class="spt-card">
+					<h2><?php esc_html_e( 'Spread the word', 'simple-posts-ticker' ); ?></h2>
+					<p><?php esc_html_e( 'A review or a share helps others find the plugin.', 'simple-posts-ticker' ); ?></p>
+					<div class="spt-share">
+						<a class="button" href="https://wordpress.org/support/plugin/simple-posts-ticker/reviews/?filter=5#new-post" target="_blank" rel="noopener"><span class="dashicons dashicons-star-filled" aria-hidden="true"></span><?php esc_html_e( 'Rate 5 stars', 'simple-posts-ticker' ); ?></a>
+						<a class="button spt-share__icon" href="https://twitter.com/intent/tweet?text=Check%20out%20Simple%20Posts%20Ticker%2C%20a%20%23WordPress%20plugin%20that%20shows%20your%20latest%20posts%20in%20a%20scrolling%20news%20ticker.&amp;url=https%3A%2F%2Fwordpress.org%2Fplugins%2Fsimple-posts-ticker%2F&amp;via=im_sayaan" target="_blank" rel="noopener" title="<?php esc_attr_e( 'Share on X', 'simple-posts-ticker' ); ?>"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="screen-reader-text"><?php esc_html_e( 'Share on X', 'simple-posts-ticker' ); ?></span></a>
+						<a class="button spt-share__icon" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwordpress.org%2Fplugins%2Fsimple-posts-ticker%2F" target="_blank" rel="noopener" title="<?php esc_attr_e( 'Share on Facebook', 'simple-posts-ticker' ); ?>"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.026 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.971H15.83c-1.49 0-1.955.93-1.955 1.886v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg><span class="screen-reader-text"><?php esc_html_e( 'Share on Facebook', 'simple-posts-ticker' ); ?></span></a>
 					</div>
 				</div>
 				<div class="spt-card">
@@ -219,6 +234,7 @@ $spt_action   = admin_url( 'admin-post.php' );
 						<li><a href="https://wordpress.org/plugins/change-wp-page-permalinks/" target="_blank" rel="noopener">WP Page Permalink Extension</a></li>
 					</ul>
 				</div>
+				<p class="spt-credits">Developed with <span class="spt-credits__heart">♥</span> by <a href="https://www.sayandatta.co.in" target="_blank" rel="noopener">Sayan Datta</a> · <a href="https://www.sayandatta.co.in/contact/" target="_blank" rel="noopener">Hire Me</a> · <a href="https://github.com/iamsayan/simple-posts-ticker" target="_blank" rel="noopener">GitHub</a> · <a href="https://translate.wordpress.org/projects/wp-plugins/simple-posts-ticker" target="_blank" rel="noopener">Translate</a></p>
 			</aside>
 		</div>
 	</div>

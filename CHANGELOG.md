@@ -1,6 +1,15 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## 2.0.1
+Release Date: Unreleased
+
+**Improvements**
+
+* Improved: The sidebar of the settings screen stays in view while you scroll.
+* Improved: New buttons in the sidebar to rate the plugin or share it on X and Facebook.
+* Improved: The donation box on the settings screen lets you choose an amount.
+
 ## 2.0.0
 Release Date: December 22, 2026
 

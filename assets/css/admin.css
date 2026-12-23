@@ -234,8 +234,7 @@
 }
 
 .spt-preview__stage {
-	min-height: 28px;
-	margin: 12px var(--spt-gutter) 18px;
+	margin: 12px var(--spt-gutter) 14px;
 	font-size: 16px;
 	line-height: 1.6;
 	transition: opacity .15s ease;
@@ -248,6 +247,7 @@
 .spt-preview__empty {
 	margin: 0;
 	font-size: 13px;
+	line-height: 1.5;
 	color: var(--spt-subtle);
 }
 
@@ -408,7 +408,7 @@
 	display: flex;
 	align-items: center;
 	gap: 16px;
-	margin-bottom: 24px;
+	margin-bottom: 20px;
 	padding: 12px var(--spt-gutter);
 	background: #fff;
 	border: 1px solid var(--spt-line);
@@ -536,7 +536,13 @@
 	background: var(--spt-danger);
 }
 
-/* Sidebar. */
+/* Sidebar: stays in view while the settings scroll. The script lowers --spt-sidebar-top
+   when the sidebar is taller than the window, so its end can be reached. */
+
+.spt-sidebar {
+	position: sticky;
+	top: var(--spt-sidebar-top, 138px);
+}
 
 .spt-card {
 	padding: 16px 20px;
@@ -565,12 +571,103 @@
 	padding: 0;
 }
 
+.spt-coffee {
+	display: flex;
+	gap: 8px;
+}
+
+.spt-admin .spt-coffee select,
+.spt-admin .spt-coffee .button {
+	min-height: 36px;
+	margin: 0;
+	line-height: 34px;
+}
+
+.spt-admin .spt-coffee select {
+	flex: none;
+	width: 88px;
+	padding: 0 26px 0 10px;
+	font-size: 13px;
+}
+
+.spt-admin .spt-coffee .button {
+	flex: 1;
+	padding: 0 8px;
+	text-align: center;
+	white-space: nowrap;
+}
+
+/* Spread the word: a text button and square icon buttons. */
+
+.spt-share {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-top: 12px;
+}
+
+.spt-share .button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 4px;
+	min-height: 30px;
+	margin: 0;
+	padding: 0 10px;
+	line-height: 1;
+}
+
+.spt-share .spt-share__icon.button {
+	width: 30px;
+	padding: 0;
+	color: var(--spt-muted);
+	border-color: var(--spt-line);
+}
+
+.spt-share .spt-share__icon.button:hover,
+.spt-share .spt-share__icon.button:focus {
+	color: var(--spt-accent);
+	border-color: var(--spt-accent);
+}
+
+/* WordPress gives icons in buttons a taller line height, which drops the star
+   below the text. */
+.spt-share .button .dashicons,
+.spt-share .button .dashicons::before {
+	flex: none;
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+	line-height: 16px;
+	vertical-align: 0;
+	color: #dba617;
+}
+
+.spt-admin .spt-credits {
+	margin: 0 0 20px;
+	font-size: 12px;
+	color: var(--spt-subtle);
+}
+
+.spt-credits a {
+	color: inherit;
+}
+
+.spt-credits a:hover {
+	color: var(--spt-accent);
+}
+
+.spt-credits__heart {
+	color: var(--spt-danger);
+}
+
 @media screen and (max-width: 1100px) {
 	.spt-layout {
 		grid-template-columns: minmax(0, 1fr);
 	}
 
 	.spt-sidebar {
+		position: static;
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 		gap: 0 20px;

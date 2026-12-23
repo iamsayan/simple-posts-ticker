@@ -226,7 +226,7 @@ $spt_action   = admin_url( 'admin-post.php' );
 					</div>
 				</div>
 				<div class="spt-card">
-					<h2><?php esc_html_e( 'My other plugins', 'simple-posts-ticker' ); ?></h2>
+					<h2><?php esc_html_e( 'More plugins by the author', 'simple-posts-ticker' ); ?></h2>
 					<ul>
 						<li><a href="https://wordpress.org/plugins/wp-last-modified-info/" target="_blank" rel="noopener">WP Last Modified Info</a></li>
 						<li><a href="https://wordpress.org/plugins/wp-auto-republish/" target="_blank" rel="noopener">RevivePress</a></li>
